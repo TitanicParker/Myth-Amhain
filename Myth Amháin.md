@@ -1594,6 +1594,652 @@ That is where the inquiry I call Fiche Ceathar begins for us.
 
 ---
 
+## Chapter Four — The Fifty-Four
+
+The person carrying the box has gone through the passage.
+
+Somebody else approaches the same passage. They have been asked to measure its width.
+
+For them, the passage presents a different undertaking.
+
+They take out a measuring tape. They establish the distance between the two walls. They write it down.
+
+The width of the passage has not changed between the two encounters.
+
+But what would constitute an adequate accomplishment has changed.
+
+The first person needed to discover a way of getting the box through. The second needed to establish a measurement.
+
+Neither accomplishment would necessarily have been sufficient for the other person.
+
+There is something about intelligibility that we can begin to appreciate here. We are not simply looking at a world and accumulating understandings of it. We have purposes. The purposes participate in establishing what we need to understand.
+
+And sometimes it is the world that introduces a matter for our consideration. A person carrying a box may hear somebody calling for help. They may put the box down. Something has become intelligible to them that changes what they are attempting to do.
+
+Our intentions can organise our intelligibility.
+
+Our intelligibility can educate our intentions.
+
+Both can be challenged by the circumstances in which we find ourselves.
+
+I would like to retain that consideration while we enter a rather different aspect of our inquiry. We are going to become interested in the constitution of the accomplishments themselves.
+
+### Enough for something
+
+Somebody asks you what time it is.
+
+You look at a clock.
+
+You tell them it is ten past three.
+
+The person thanks you.
+
+We have participated in a little completion.
+
+We have not completed our acquaintance with time. We have not completed our acquaintance with the person who asked the question. We may not even know why they wanted to know the time.
+
+But there was something they required of us. And what we made available was sufficient for that requirement.
+
+Now imagine that the person needed to know how much time remained before a train departed.
+
+They may have to bring what you have told them into relationship with something else.
+
+Perhaps they know the train leaves at half past three.
+
+There are twenty minutes.
+
+That is a further accomplishment.
+
+And it may be that twenty minutes is enough time for them to get to the station.
+
+There is another accomplishment available there.
+
+The little encounter with the clock can furnish something for each of these developments without having accomplished any of them in advance.
+
+We do not have to finish everything in order to finish something.
+
+This is of particular interest to me.
+
+We are continually arriving at points from which we can continue. The fact that there is more to do does not deprive what we have done of its completion.
+
+We could never make our way through a conversation if every understanding had to await the completion of every other understanding that might eventually be related to it.
+
+Something can be sufficiently intelligible for a particular matter to be resolved.
+
+I call this local sufficiency.
+
+It concerns the matter that has become sufficiently resolved, not the entirety of the life in which the resolution has occurred.
+
+And there is an important difference between the sufficiency of an answer and the adequacy of the answer to reality.
+
+Suppose the clock was wrong.
+
+You and the person who asked the question might both have proceeded on the understanding that it was ten past three. Something was settled between you. Yet it was not the time you supposed it was.
+
+The recognition of a completion does not oblige us to endorse its content.
+
+It does give us an opportunity to investigate something about its constitution.
+
+### Six things that can happen
+
+I would like to invite you into a little workshop.
+
+A person has brought a bicycle in for attention.
+
+There are a number of tools on a bench. The person attending to the bicycle reaches for one of them.
+
+Their companion stops them.
+
+That is the wrong size.
+
+They pick up another.
+
+There is a distinction that has become available. Before it was recognised, the two tools may have been treated as interchangeable for the task at hand. Now there is a difference that matters.
+
+I call this kind of accomplishment *Differentiation*.
+
+The word is longer than much of the activity it names.
+
+You may recognise the same kind of change when you discover that two people you had taken to be sisters are in fact mother and daughter. Something that was not adequately distinguished has become so.
+
+Let us stay in the workshop.
+
+The bicycle has to be lifted so that its rear wheel can turn freely.
+
+The person working on it has been trying to find a way of supporting it.
+
+Their companion shows them an adjustable stand.
+
+Now there is a possibility that was not previously available to them.
+
+I call this kind of accomplishment *Opening*.
+
+What interests us is the increase in availability. A way forward has become accessible. It might be the possibility of examining a bicycle, visiting a place or asking a question that we had previously thought we were not in a position to ask.
+
+The bicycle is on the stand.
+
+The person turns the pedals. They notice that a noise occurs each time a particular part of the chain passes over a wheel.
+
+Something about the noise has acquired a bearing upon something else.
+
+It is not simply another sound they have heard. There is a connection that has become intelligible.
+
+I call this kind of accomplishment *Relating*.
+
+You may be acquainted with it from an occasion on which somebody's explanation enabled you to discover why two events belonged together.
+
+The person in the workshop now finds that a component is out of alignment.
+
+They adjust it.
+
+The component fits as it should.
+
+Something that had been inadequate to a requirement has become adequate.
+
+I call this kind of accomplishment *Repair*.
+
+We have opportunities to recognise it in the correction of a calculation, the alteration of an arrangement that was not working, or the discovery of a more adequate understanding of a particular circumstance.
+
+The bicycle has had several parts removed during the course of the work.
+
+The person puts them back together. The parts take up their places within the organisation to which they belong.
+
+We have something more than a collection of separate items on a bench.
+
+I call this kind of accomplishment *Integration*.
+
+We may recognise it in the formation of an understanding in which several previously separate considerations acquire their places within a whole.
+
+The person has one final decision to make.
+
+They have been considering whether a particular part needs to be replaced. They have examined it. They have established that it does not.
+
+That matter need not remain outstanding.
+
+I call this kind of accomplishment *Settlement*.
+
+The undertaking can proceed without the person continuing to seek an answer to that particular question.
+
+We have been in the workshop for a little while.
+
+There is a great deal more that might have happened there. And there is no reason to suppose that these six accomplishments would ordinarily occur in the order in which I have introduced them.
+
+The discovery that the part need not be replaced might have occurred at the beginning of the work. A distinction might have become available in the course of putting the bicycle back together.
+
+We are not considering six stages of bicycle repair.
+
+We are becoming acquainted with six kinds of change that can occur within intelligibility.
+
+The names will be useful to us because we can bring them with us when we leave the workshop.
+
+Differentiation. Opening. Relating. Repair. Integration. Settlement.
+
+We call them the six Transformation Patterns.
+
+### Where the accomplishment is complete
+
+Now I would like us to visit a person who has been trying to discover why a lamp will not light.
+
+They find that the plug has come out of the socket.
+
+They put it back in.
+
+The lamp lights.
+
+The resolution of the difficulty has gathered around a decisive point in the arrangement.
+
+Everything else required for the lamp to function was adequately in place. The connection at the socket was the matter upon which the resolution depended.
+
+Now imagine another person trying to discover why the lighting in a theatre is not working as required.
+
+The lights have to come on and go off at particular moments. Different parts of the stage have to be illuminated at different times.
+
+The person makes a correction to one of the arrangements.
+
+That is not yet enough.
+
+They have to establish that the arrangements are adequate throughout the performance. The sequence itself belongs to what needs to be made sound.
+
+A successful adjustment at one point cannot furnish the entirety of the required accomplishment.
+
+We are interested in a difference between the two kinds of completion.
+
+In the first, the completion gathers around a privileged locus.
+
+In the second, completion belongs to a range across which the undertaking must become adequate.
+
+The difference is not merely that the second person has more work to do.
+
+A single matter may require an extensive amount of work to resolve. Many little matters may depend upon a single decisive recognition.
+
+What concerns us is the shape of the sufficiency itself.
+
+I call the first shape *Focal* and the second *Distributed*.
+
+These words become useful when we consider accomplishments that are quite unlike anything to do with lighting.
+
+Suppose you are reading an account of a journey and cannot discover where it began. One sentence supplies the missing place.
+
+Your particular difficulty has been resolved at a point.
+
+Suppose instead that you are trying to discover how the journey proceeded. Knowing the starting place does not furnish the sequence of the journey. The relationships between its various portions belong to what you are trying to understand.
+
+The required completion belongs across the course.
+
+We have been recognising the difference between these kinds of sufficiency for much of our lives.
+
+There is a third shape of completion to which I would like to introduce you.
+
+### When something ceases to govern
+
+Imagine a person who has wanted to attend a gathering for many years.
+
+They have always understood that attendance was restricted to members of a particular organisation.
+
+They are not a member.
+
+As far as they are concerned, the possibility is unavailable.
+
+Then somebody tells them that the restriction has been abolished.
+
+They establish that this is indeed the case.
+
+The gathering has become an available option.
+
+The person has not become a member of the organisation. They have not found a way of evading the restriction.
+
+The restriction no longer determines whether they may attend.
+
+We could consider the opening that has occurred without knowing very much about the gathering itself.
+
+Something that formerly governed the availability of the possibility has lost that authority.
+
+I call this shape of completion *Release*.
+
+The word deserves a little care.
+
+Imagine that somebody takes an old notice announcing the restriction off a wall. The restriction itself is still in force.
+
+The notice has been removed. The availability of the gathering has not changed.
+
+Removal alone does not furnish the accomplishment with which we are concerned.
+
+And the notice could remain on the wall after the restriction had been abolished. It could be retained as a little piece of the history of the organisation.
+
+What it says would remain intelligible to us.
+
+It would no longer determine whether we could attend.
+
+We have an opportunity here to recognise something of considerable significance beyond the circumstances of a gathering.
+
+An understanding may remain available to a person without continuing to govern the way they participate in a situation.
+
+We shall be returning to that possibility in this book.
+
+For now, let us become acquainted with the three names we have acquired.
+
+Focal. Distributed. Release.
+
+We call them the three Completion Topologies.
+
+The word topology is being used here to draw attention to the structural shape through which an accomplishment is sufficiently realised.
+
+We have not replaced our six Transformation Patterns with these three forms of completion.
+
+We are becoming acquainted with another consideration that belongs to the constitution of an accomplishment.
+
+### What remains available
+
+I would like you to imagine that there are two very similar keys on a table.
+
+You have been trying to establish which of them is the key to your shed.
+
+Somebody identifies it for you.
+
+This is the shed key.
+
+A particular determination has become available to you.
+
+We are in a position to make further use of that determination. You can point the key out to another person. You can remember which key it is when you next need to go to the shed.
+
+What remains available as the accomplished result is the identified key.
+
+I use the word *Standing* for the mode in which the achieved determination itself is available.
+
+Now imagine that somebody tells you the longer of the two keys is the shed key.
+
+You are considering the two keys in relation to one another.
+
+What has become available as a distinction may reside in that relationship. The key's being the longer one is not a determination that belongs to it independently of the comparison.
+
+We can acquire an understanding that remains constituted through something else.
+
+Consider a person who learns that a particular shelf can bear a load only while a support is in place.
+
+They have acquired an understanding of a capacity in relation to a condition that sustains it.
+
+The condition is not an incidental detail that can be discarded from the understanding.
+
+I use the word *Bearing* for the mode in which the accomplished result remains what it is through a constitutive relation of that nature.
+
+There is another way in which an accomplishment can remain available.
+
+Suppose somebody has been unable to distinguish the two keys when they are in a hurry.
+
+They establish a difference that enables them to select the appropriate key whenever the need arises. The decisive distinction is now operative in their selection.
+
+Their accomplishment is available as a difference in what they can do.
+
+I use the word *Efficacy* for the mode in which the achieved result is available as an operative effect, capacity or consequential difference in continuation.
+
+We could distinguish an understanding of what constitutes a correct movement on a musical instrument from an acquired capacity to make the movement in the course of playing.
+
+Both are intelligible accomplishments.
+
+Their respective modes of availability need not be identical.
+
+There is an important qualification here.
+
+Something that is available as Standing can be useful. Something that is available as Bearing can have consequences. An accomplishment need not be described as Efficacy merely because a person subsequently does something with it.
+
+We are investigating how the result is accomplished as available, rather than collecting everything that might happen afterwards.
+
+Standing, Bearing and Efficacy are the names of the three Persistence Modes.
+
+They do not refer to three periods in the life of an accomplishment.
+
+We are not saying that something first stands, subsequently acquires bearings and eventually becomes effective.
+
+They are distinguishable ways in which completed intelligibility can be available for further participation.
+
+### The three together
+
+We have arrived somewhere quite interesting.
+
+We have become acquainted with six kinds of transformation.
+
+We have become acquainted with three structural shapes of completion.
+
+And we have become acquainted with three modes in which what has been accomplished remains available.
+
+We have been able to consider them separately because we are investigating them.
+
+But the accomplishments we encounter in ordinary life need not arrive in separate portions corresponding to our investigation.
+
+Imagine somebody approaching a counter to collect a parcel.
+
+There are several parcels behind the counter.
+
+The person attending to them identifies the parcel that belongs to the customer.
+
+There is a particular that has become distinctly available at the decisive point of identification. Its identity is the achieved determination.
+
+In the grammar I have been developing, that is the form called *Focal mark*.
+
+We can give its structural address.
+
+Differentiation × Focal × Standing.
+
+The little expression that accompanies this address in our reference work is:
+
+*This.*
+
+We have recognised a form of intelligible accomplishment that has one character.
+
+We have not first made a differentiation and then made it focal and then done something else to make it stand.
+
+The particular becomes distinctly available as the determination in which the completion resides.
+
+The three terms of the address help establish the character of that one accomplishment.
+
+Let us consider something else.
+
+Suppose somebody is standing at a window with a friend, looking at two trees.
+
+Their friend asks which of the trees is an oak.
+
+They indicate the one on the left.
+
+The two trees have now acquired different standings within the particular contrast in which the oak is being distinguished.
+
+For the purposes of an inquiry into that contrast, the achievement may consist in the focal distinction whose determination is constituted through what it is set apart from.
+
+We can consider the form called *Binary bearing*.
+
+Its address is:
+
+Differentiation × Focal × Bearing.
+
+Its companion expression is:
+
+*This, not that.*
+
+The scene on its own does not guarantee that this is the accomplishment we should identify. We have to know what was outstanding and what has become sufficiently available. The same words might instead be used to settle a choice.
+
+But if the achievement resides in the contrast-bearing distinction, we have a different structural form from the first.
+
+Now imagine somebody marking a piece of wood where it is to be cut.
+
+There is a difference that is being made operative at a decisive threshold. The mark determines which portion of the wood will be retained and where the cutting is to occur.
+
+If the achieved distinction consists in its determining force at that threshold, we can consider a third form.
+
+Differentiation × Focal × Efficacy.
+
+In the reference work it is called *Boundary act*.
+
+Its companion expression is:
+
+*This far.*
+
+We could spend a considerable amount of time becoming acquainted with the differences between these three forms.
+
+Yet the expressions that help us recognise them are already very familiar.
+
+This.
+
+This, not that.
+
+This far.
+
+I do not suppose you needed a structural education in order to become acquainted with the expressions. You have been bringing distinctions of this nature into your life for years.
+
+We are giving ourselves a way of becoming more acquainted with what we can already recognise.
+
+### Fifty-four addresses
+
+Let us see what we have available to us.
+
+There are six Transformation Patterns.
+
+For each there are three proposed Completion Topologies.
+
+And for each pairing there are three proposed Persistence Modes.
+
+Six multiplied by three multiplied by three gives us fifty-four.
+
+That is where the name of the Fifty-Four comes from.
+
+We have a way of giving an address to each of the proposed forms of completed intelligibility.
+
+I call the discipline through which the three dimensions determine one form *Dimensional Conjunction*.
+
+It is important that we do not mistake the multiplication for the manner in which the accomplishments are constituted.
+
+We can use three numbers to identify a point in a space without suggesting that the point is made of three separate little points.
+
+Similarly, we can distinguish the three dimensions for the purposes of our inquiry without supposing that the accomplishment consists of three separately completed activities.
+
+The transformation is realised through its particular completion and in its particular mode of availability.
+
+The three dimensions belong to the constitution of one form.
+
+There is a considerable amount of work involved in becoming acquainted with those forms individually.
+
+I have made the [complete reference table](https://github.com/TitanicParker/fiche-ceathar/blob/main/THE_54_COMPLETE_REFERENCE_TABLE.md) available separately from this book. There is also a [controlling reference](https://github.com/TitanicParker/fiche-ceathar/blob/main/THE_54_CONTROL.md) containing the definitions and the discipline through which the fifty-four addresses are constituted.
+
+You are welcome to become acquainted with them if that interests you.
+
+You do not need to memorise them to continue with our conversation.
+
+Indeed, I would rather you went on enjoying your own exercise of intelligibility than began wondering at every turn whether you had correctly identified the number of an accomplishment.
+
+We are not furnishing humanity with fifty-four instructions.
+
+We are investigating the possibility of a finite architecture through which indefinitely many particular accomplishments can be recognised.
+
+### An unfinished inquiry
+
+There is something we have to distinguish about the number fifty-four.
+
+The number follows from the arrangement of the dimensions we have proposed.
+
+That is a mathematical matter.
+
+Whether those dimensions adequately distinguish the completed intelligibilities we encounter is another matter.
+
+And whether they distinguish all of them is another matter again.
+
+We may find that we can recognise an accomplishment more adequately through this architecture than we could before. We may also find an accomplishment that challenges the architecture.
+
+I would like the inquiry to remain available to both possibilities.
+
+Imagine a person who has become so proficient in the use of a classification that they can make everything they encounter appear to belong to one of its categories.
+
+That might be an impressive exercise of intelligibility.
+
+It would not necessarily establish the adequacy of the classification.
+
+The purpose with which we investigate something can participate extensively in what we subsequently find.
+
+There is a difference between trying to discover whether an architecture is adequate and trying to establish that it is adequate.
+
+I would like to preserve the first undertaking.
+
+And there is something else that matters to our conversation.
+
+The Fifty-Four are concerned with completed intelligible accomplishments.
+
+A person sitting in a room wondering how they are going to respond to some difficult news is not necessarily in possession of the accomplishment they are seeking.
+
+Yet a great deal may be intelligible to them about the circumstances in which they are wondering.
+
+They may understand the news. They may recognise that a decision is required. They may know that they need more information.
+
+There is room in intelligibility for all of that.
+
+There is room for a question to remain alive.
+
+Our structural inquiry concerns the accomplishments that become sufficiently available within that wider territory.
+
+It does not require us to treat the unfinished as something that ought to be completed as quickly as possible.
+
+Sometimes a particularly significant accomplishment is the recognition that a matter cannot yet be settled.
+
+That recognition can be complete while the matter itself remains outstanding.
+
+We have a way of continuing without pretending to have arrived.
+
+### The life that furnishes the contents
+
+Consider somebody sitting beside a river.
+
+They have been looking at the water for a long time.
+
+Eventually something about the movement of the water becomes intelligible to them that had not been apparent when they arrived.
+
+They may come to recognise a relationship between the movement at the edge and the movement further out.
+
+The discovery belongs to their acquaintance with that river on that afternoon.
+
+Somewhere else, a person is considering a problem in mathematics.
+
+A relationship becomes intelligible to them.
+
+We may eventually be able to recognise something structurally common to the two accomplishments.
+
+That would not provide us with the contents of either discovery.
+
+Nor would it tell us what the people concerned would subsequently accomplish through those discoveries.
+
+This is the possibility that has made the investigation so interesting to me.
+
+A form need not contain the particularity of its exercise in advance.
+
+If the form of an opening can be recognised, that does not tell us what will become available through it.
+
+If the form of a settlement can be recognised, that does not tell us which question will be answered.
+
+And if the form of a release can be recognised, that does not tell us what the person will discover in circumstances no longer governed by the former constraint.
+
+We have an opportunity to consider commonality without making the future of the individual a predetermined matter.
+
+The fifty-four addresses do not enumerate fifty-four things a human being can know.
+
+They propose distinguishable forms through which things can become sufficiently available.
+
+Consider the distinction between the little number of letters with which this book is being written and the number of conversations we might have through their arrangement.
+
+The letters do not tell us what our next conversation will be.
+
+The comparison is limited, but it may help us appreciate the possibility of an architecture whose finitude need not impose a corresponding finitude upon the particular accomplishments realised through it.
+
+There is a further consideration.
+
+We could become extensively acquainted with the structural constitution of an accomplishment without becoming acquainted with the goodness of the purpose it served.
+
+A distinction can be made in order to assist somebody.
+
+A distinction can be made in order to exclude them.
+
+A person can become proficient in arranging evidence in a manner that makes a false account appear convincing.
+
+The fluency of the accomplishment would not resolve the question of its goodness.
+
+Our concern for the wellbeing of intelligibility therefore has a territory of its own.
+
+It is not a matter of securing the largest possible number of completions.
+
+It is a concern for the quality of our developing participation in reality.
+
+We are going to have much more occasion to become acquainted with what that can mean.
+
+### Something for the next occasion
+
+We began this chapter with a person carrying a box through a passage.
+
+The person has probably forgotten the difficulty they encountered at its entrance.
+
+They may be putting the box down somewhere else.
+
+But imagine that tomorrow they have another box to carry through another passage.
+
+Something from the first encounter may be available to them.
+
+They may recognise the possibility of turning the box before they reach the entrance.
+
+An accomplishment that was sufficient for one occasion has acquired a bearing upon another.
+
+It is not necessary for the second occasion to reproduce the first.
+
+And the person need not begin their education again.
+
+There is a considerable adventure in that possibility.
+
+What happens to something after it has become sufficiently intelligible?
+
+How does it become available to us in circumstances that were not present when we acquired it?
+
+How does something we once needed assistance to accomplish become something we can accomplish quite readily ourselves?
+
+And what might subsequently become intelligible to us because we have acquired that capacity?
+
+The little encounter at the passage has given us somewhere from which to continue.
+
+We are going to become interested in what remains available.
+
+---
+
 ## The twelve chapters
 
 ### Part I — Becoming acquainted
