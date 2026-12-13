@@ -1020,6 +1020,580 @@ I would now like us to turn towards the activity itself.
 
 ---
 
+## Chapter Three — On the other side of meaning
+
+The door was open.
+
+I would like you to stay with that sentence for a moment.
+
+There is very little in it to detain you. You may have imagined a door. You may simply have understood what I said without imagining one.
+
+Now suppose I had written something slightly different.
+
+The door was open after all.
+
+There is a little more going on here.
+
+The door has not acquired another physical characteristic. It is still open. But I have introduced something about the circumstances in which its being open has become apparent.
+
+The words *after all* bring an earlier understanding, or expectation, into our company.
+
+Perhaps somebody thought the door was closed.
+
+Perhaps we had been told it would be locked.
+
+I have supplied neither of those circumstances. Yet you may already have recognised what sort of circumstance would make the words appropriate.
+
+We are in possession of something other than the meaning of the word *door* and the meaning of the word *open*.
+
+Consider how readily it became available to us.
+
+Now let me change the sentence again.
+
+Even the door was open.
+
+We have a different situation on our hands.
+
+There may be other things that were open. The door's being open has become significant in relation to something else. Perhaps it was the last thing we expected to find open.
+
+And again, I have not needed to tell you what the other things were.
+
+The three sentences could have been written about the same door on the same occasion. But they would be making different contributions to the person receiving them.
+
+The differences are small enough to be supplied by a word or two.
+
+They are large enough to alter the circumstances of our understanding.
+
+I would like us to become a little more acquainted with what we have just done.
+
+### Something happening to the meaning
+
+Imagine that you are reading a story about somebody who has been waiting for a friend.
+
+The friend has promised to come at seven.
+
+At half past seven there is still no sign of them.
+
+You read on.
+
+At eight, a taxi stops outside the house.
+
+The person getting out of the taxi is not the friend.
+
+For a moment, the arrival of the taxi may have furnished something for the expectation you acquired earlier. Then the next sentence has required a little alteration.
+
+You are still reading the story.
+
+You have not had to discontinue your interest in the people involved in order to become acquainted with the alteration. Indeed, your interest in them may have increased on account of it.
+
+An author can make considerable use of that proficiency.
+
+They can allow something to become intelligible to you in one chapter and introduce something in a later chapter that changes its bearing upon the story.
+
+You may suddenly recognise the significance of a remark that seemed unimportant when you first encountered it.
+
+The author need not print the earlier pages again.
+
+Some of the circumstances of your earlier reading are still available to you. Something can now happen to those circumstances.
+
+And the pleasure of the story may consist partly in your participation in that happening.
+
+You may put the book down and tell somebody that it had a marvellous ending.
+
+You are unlikely to tell them about the extent of the structural activity in which you participated during the reading of the final pages.
+
+You were finding out what happened.
+
+I have been particularly interested in this for a number of years.
+
+We are ordinarily in the company of what has become intelligible. The activity through which it became intelligible has very little occasion to occupy us once we have arrived there.
+
+And why should it?
+
+The purpose of finding out whether a friend has arrived is not ordinarily to become acquainted with the constitution of the discovery.
+
+We want to know whether our friend has arrived.
+
+Something can be working remarkably well in our lives without becoming something we are particularly interested in.
+
+### The knot and the parcel
+
+Perhaps there is a way of becoming acquainted with this without remaining in the vicinity of sentences.
+
+Imagine somebody wrapping a parcel.
+
+They have put a piece of paper around a box. They are holding two ends of a piece of string.
+
+They draw the ends together.
+
+A knot is tied.
+
+What interests the person wrapping the parcel is probably whether the string will hold.
+
+We can take an interest in that too.
+
+But suppose we are learning to tie the knot. The movement of the two ends of the string may acquire a rather different significance for us.
+
+Where did that end go?
+
+Which part did you pull?
+
+We are now attending to something that the experienced person may have accomplished without its becoming a separate object of attention.
+
+The same parcel can furnish quite different occasions of intelligibility.
+
+Somebody taking it to a friend may be entirely occupied with its contents. Somebody learning to wrap it may be occupied with the way the string is arranged.
+
+A person who manufactures string might become interested in its resistance to being pulled apart.
+
+There is no requirement that all these interests should occupy the person at once.
+
+We can move from one to another.
+
+I am proposing a similar movement in relation to our ordinary intelligible activity.
+
+There is a significance we ordinarily attach to the words we read, the things we encounter and the arrangements we make.
+
+We can also become interested in the manner in which that significance becomes available.
+
+The difference is not between something real and something imagined. Nor is it between two worlds of which only one can be inhabited.
+
+It is a difference in what becomes a matter of interest to us within our encounter with the world.
+
+When we have learned something about the knot, we can return to the business of wrapping the parcel.
+
+I hope we can do something of that nature with the reading of this book.
+
+We can become acquainted with a little of the activity sustaining our encounter with meaning, and then return to the pleasure of meaning itself.
+
+### What has been done here?
+
+I am going to furnish you with three little occasions.
+
+This is the one.
+
+There is room for another.
+
+That will do.
+
+You need not know what we are talking about to recognise that the three sentences are doing rather different things.
+
+The first makes a selection available. The second makes a possibility available. The third may bring an outstanding matter to a satisfactory conclusion.
+
+The sentences are small enough for us to remain acquainted with what they are doing without becoming extensively occupied by their contents.
+
+Now let us furnish them with a little more content.
+
+A person is in a shop choosing a pair of shoes.
+
+This is the one.
+
+A person is making arrangements for a dinner and discovers there is an unoccupied seat.
+
+There is room for another.
+
+A person is pouring water into a glass for a friend.
+
+That will do.
+
+We have furnished each sentence with circumstances in which it might have a particular bearing.
+
+The shoes, the dinner and the glass of water are quite different things.
+
+Yet there is a way in which we can recognise what has been accomplished in each of the circumstances without knowing very much more about any of them.
+
+Now imagine somebody choosing a paint colour instead of a pair of shoes.
+
+This is the one.
+
+What has changed?
+
+We have a different object of selection. The accomplishment of settling upon a particular possibility remains recognisable.
+
+And we could find ourselves making a selection without saying a word. Somebody holds up two things. We point to one of them.
+
+Something has become adequately available between us.
+
+We can begin to distinguish the content of an intelligible accomplishment from something about the accomplishment itself.
+
+This does not require us to assume that the same words always furnish the same accomplishment.
+
+Imagine that we are looking for a lost key and somebody holds one up.
+
+This is the one.
+
+On that occasion the sentence may furnish a recognition rather than a choice.
+
+The circumstances matter.
+
+We are interested in what was outstanding before the contribution and what has become available as a result of it.
+
+A person can know all the words in a sentence and still be unsure what the sentence has accomplished on a particular occasion.
+
+There may be something about the circumstances that they need to discover.
+
+This happens very naturally when we overhear a conversation.
+
+Somebody says, “That's enough.”
+
+We understand the words.
+
+We may have very little understanding of what has become enough, or what further activity the speaker is bringing to a conclusion.
+
+We possess a familiarity with the expression that allows us to recognise the kind of contribution it might make. We do not yet possess an adequate acquaintance with the contribution it has actually made.
+
+This is going to be important to our structural inquiry.
+
+We cannot simply collect sentences and assume that everything we want to know about their intelligibility is contained in the arrangement of their words.
+
+We may have to become acquainted with the encounter in which something was accomplished.
+
+### The world we have learned to inhabit
+
+Imagine arriving in a town where you have never been before.
+
+You are standing on a pavement. You want to cross the road.
+
+There are lights opposite you. You recognise their significance.
+
+Somebody has put a little button on a post. You may understand what the button is for without having seen that particular button before.
+
+Much of the town is unfamiliar to you. Yet there is quite a lot about the town with which you are already acquainted.
+
+You recognise a shop. You recognise a bus stop. You recognise that a person standing at a doorway is waiting for somebody to let them in.
+
+And there may be things you do not recognise.
+
+Perhaps you are unfamiliar with the arrangements for paying for a journey. You watch somebody else make use of them.
+
+A little more of the town becomes available to you.
+
+We are in the company of a physical environment. We are also in the company of an immense inheritance of human understandings through which that environment has been furnished.
+
+A piece of paper can be a ticket.
+
+A painted line can be a boundary.
+
+An arrangement of lights can tell people that they may proceed.
+
+These significances are not necessarily apparent from the physical characteristics of the objects alone.
+
+You could know a great deal about the materials from which a ticket was made without knowing that it entitled its holder to a journey.
+
+And you could know remarkably little about those materials while making perfectly competent use of the ticket.
+
+The town has been furnished with things that have acquired significance in human activity. You have brought to the town an education in the exercise of many of those significances.
+
+Neither the town nor your education needs to furnish the entirety of the encounter in advance.
+
+There can be a further discovery.
+
+You find that the ticket is valid on a different route from the one you had expected.
+
+Something about the town becomes more extensively available to you.
+
+Your experience has contributed to the education through which your next experience of the town will take place.
+
+I would like to consider three aspects of this little adventure.
+
+There is an environment in which you are participating.
+
+There is the experience you are having in that environment.
+
+And there are understandings through which you are able to account for something about your experience.
+
+Those understandings may bear upon the way in which you subsequently participate in the environment.
+
+You may have acquired a mistaken understanding.
+
+Perhaps you believe that the ticket is valid for a second journey when it is not.
+
+You get on the bus. The driver tells you otherwise.
+
+The environment has not been obliged to conform to what you have made intelligible about it.
+
+We have an opportunity for further education on account of that.
+
+Our explanations belong to the developing circumstances of our participation in reality. They do not thereby acquire authority over reality.
+
+And something about our explanations can become intelligible to us through our subsequent participation.
+
+The discovery that we were mistaken is itself an intelligible event.
+
+We are beginning to become acquainted with the circularity of an undertaking that need not keep taking us to the same place.
+
+### An intelligible environment
+
+There is a place I would like us to go from here.
+
+Imagine a child accompanying an adult into a library.
+
+The child has not yet learned to read.
+
+There are shelves full of objects. Some of them have pictures on them. The adult takes one of the objects off a shelf and opens it.
+
+A great deal of the wealth of that library is not yet available to the child in the manner in which it is available to the adult.
+
+The child may have a very enjoyable afternoon in the library.
+
+But there are things that could become intelligible to the child there in ten years' time that are not becoming intelligible to them today.
+
+The shelves need not have changed very much in the meantime.
+
+Consider what has happened when the child becomes a fluent reader.
+
+They have not simply acquired an item of knowledge about the library. They have acquired something through which a great number of otherwise unavailable encounters can take place.
+
+They can go to the shelf themselves.
+
+They can discover something they had not been looking for.
+
+They can find that somebody who lived two hundred years ago has something to say that bears upon the circumstances of their present life.
+
+The child has acquired a way of participating in the library that could not have been furnished merely by increasing the number of books in it.
+
+And the people who wrote the books have furnished something that could not have been acquired merely by learning to read.
+
+We can begin to recognise two histories participating in the encounter.
+
+The history of what humanity has made available.
+
+And the history of the person to whom it is becoming available.
+
+The histories meet in a present accomplishment.
+
+A library is a particularly visible instance of this arrangement. Much of the world in which we live has something of the character of that library.
+
+We inherit ways of making a garden, ways of arranging a meeting, ways of resolving a dispute, ways of finding out what the weather might be tomorrow.
+
+We inherit ways of making our intentions apparent to somebody else.
+
+We inherit things we can do with our hands.
+
+We inherit explanations that are adequate to the circumstances in which we exercise them and explanations that may turn out to be considerably less adequate than we have supposed.
+
+The extent of the inheritance is far greater than the portion that becomes available in any particular life.
+
+And we continually contribute to it.
+
+Somebody devises a more convenient way of doing a familiar thing. Somebody discovers that an explanation they have been giving to people for years is inadequate. Somebody acquires a proficiency in making a difficult idea available to children.
+
+The circumstances of subsequent intelligibility can change because of those accomplishments.
+
+There is a sense in which we can speak of an intelligible environment.
+
+It includes what has become available to us through our own participation. It includes what has been made available through the participation of others. And it includes arrangements in the world through which further participation becomes possible.
+
+You are living in the company of that inheritance at the moment.
+
+### The matrix
+
+Perhaps you are familiar with the idea of a matrix.
+
+I want to make a particular use of the word here.
+
+Imagine an arrangement whose operation becomes so fluent that the person benefiting from it has little reason to attend to the arrangement itself.
+
+Consider a person writing an ordinary message on a phone.
+
+They are arranging to meet a friend.
+
+They touch a few places on a little piece of glass. The friend receives the message in another part of the world.
+
+The person writing the message is probably occupied by the arrangements for the meeting.
+
+There is a tremendous amount of human accomplishment participating in those arrangements that has not needed to enter their attention.
+
+Somebody had to develop ways of representing written language electronically. Somebody had to develop ways of conveying information between distant places.
+
+The successful operation of those accomplishments permits the person to be occupied by something else.
+
+They do not need to be conversant with the engineering of the phone in order to invite their friend to dinner.
+
+Indeed, the engineers may have been particularly interested in making the operation available in such a way that the person using it could attend to the dinner.
+
+I find something comparable in the activity with which we have been becoming acquainted.
+
+Its fluency permits us to attend to what becomes intelligible rather than continually occupying us with the constitution of its becoming intelligible.
+
+We have acquired a world of meanings through which much of our participation in reality proceeds.
+
+The meanings are continually being exercised, extended, revised and brought into relationship.
+
+And behind the apparent ease of the exercise there is an extraordinary wealth of intelligible accomplishment.
+
+I use the matrix as a metaphor for this developing arrangement.
+
+I am not suggesting that the world we encounter is an illusion produced by a hidden machine. I am not proposing that our bodies or other people are less real than our understandings of them.
+
+The machine in this metaphor is not somewhere else.
+
+We are interested in an activity in which we ourselves are participating.
+
+When I wrote the first sentence of this chapter, you were able to attend to the door.
+
+The structure of the sentence did not have to become the subject of your attention.
+
+When I introduced the words *after all*, you were able to discover a different bearing of the same situation.
+
+We did not need to interrupt the encounter with a technical description of what had just become available.
+
+There is a particular sense in which the meaning conceals the structure.
+
+The structure keeps the meaning running.
+
+The more successfully the accomplishment is exercised, the less occasion there may be for its constitution to become a matter of interest.
+
+We generally discover the inadequacy of an arrangement more readily than we become acquainted with the adequacy of the arrangements through which our lives are already proceeding.
+
+The phone stops working.
+
+The door will not open.
+
+A word arrives that we do not understand.
+
+Now something about the conditions of our participation can become a matter of interest to us.
+
+But we need not wait for something to go wrong.
+
+We can become interested in what is working.
+
+### A different sort of attention
+
+Imagine listening to a piece of music that you know well.
+
+There is a particular passage you enjoy.
+
+You may recognise its approach before it arrives.
+
+You may notice that the person performing the music is taking it a little more slowly than the person whose performance is familiar to you.
+
+A relationship between the present performance and your acquired acquaintance with the music has become available.
+
+And you are still listening to the music.
+
+A musician sitting beside you may be acquainted with other aspects of the performance. They may notice a particular movement in the harmony. They may recognise something about the way in which the musicians have prepared for the passage you enjoy.
+
+The musician need not have a diminished enjoyment of the music on account of that acquaintance.
+
+Something that was already enjoyable may have acquired further dimensions of interest.
+
+We can consider the possibility of a similar enrichment in our reading and in the ordinary activity of our lives.
+
+I do not want us to spend the remainder of this book stopping at the end of every sentence to investigate what we have accomplished.
+
+That could become a considerable impediment to our conversation.
+
+There are occasions, however, when it may be delightful to catch ourselves in the act of making something intelligible.
+
+A friend says something.
+
+We have suddenly understood why an earlier encounter took the course it did.
+
+We recognise that a relationship has become available to us that was not available a moment ago.
+
+We may enjoy the discovery and also become acquainted with something about the nature of the discovery.
+
+The two interests can belong to the same occasion.
+
+And we can return to the conversation.
+
+This is one of the things I hope our inquiry will make more readily available.
+
+It need not become another continuous occupation of our attention.
+
+We have no reason to exchange our interest in the contents of life for an exclusive interest in the manner in which its contents become intelligible.
+
+Indeed, the immense variety of those contents furnishes the circumstances in which we can become acquainted with the activity.
+
+### Something we can investigate
+
+Let us return once more to the door.
+
+The door was open.
+
+The door was open after all.
+
+Even the door was open.
+
+We have encountered three expressions whose content has much in common.
+
+Yet each can make a different contribution to the developing understanding of a reader.
+
+Now consider an entirely different situation.
+
+A friend has been looking for their glasses.
+
+They discover them on top of a book.
+
+The glasses were there after all.
+
+There is a relationship between this expression and the second of our sentences about the door.
+
+It does not concern the physical resemblance of glasses to a door.
+
+Nor does it require the person looking for the glasses to have read our earlier sentence.
+
+We can become interested in something about the constitution of what has been accomplished.
+
+And we can entertain a possibility.
+
+If we were to acquaint ourselves extensively with the ordinary accomplishments of human intelligibility, might we discover some distinguishable forms recurring throughout their extraordinary variety?
+
+Could we recognise something that has taken place in the reading of a story in an accomplishment that occurs while people are repairing a bicycle?
+
+Could a relationship we encounter in the resolution of a mathematical problem also become apparent in the resolution of a quite ordinary misunderstanding?
+
+We are not yet saying that it does.
+
+We are beginning to discover how we might investigate the question.
+
+We would have to be attentive to what actually occurred on each occasion.
+
+We would need to distinguish what was not yet adequately available from what subsequently became available.
+
+We would have to discover whether the proposed resemblance concerned the constitution of the accomplishment or merely the language in which we described it.
+
+And we would have to remain available to the discovery that two things we initially regarded as corresponding were substantially different.
+
+We have quite an undertaking ahead of us.
+
+Fortunately, we do not have to leave the ordinary circumstances of human life to find material for it.
+
+You and I have already furnished a great deal of that material in the course of getting acquainted with one another.
+
+There is one more little thing I would like us to do before we proceed.
+
+Imagine somebody approaching a narrow passage with a large box in their arms.
+
+They stop at the entrance.
+
+The box will not fit.
+
+They turn it on its side.
+
+Now it will fit.
+
+We could leave the person to continue their journey.
+
+But something about the encounter has become a matter of interest to us.
+
+We have witnessed a change in the relationship between what the person was attempting to accomplish and the circumstances in which they were attempting it.
+
+Something that was outstanding has been sufficiently resolved for the journey to continue.
+
+We have not needed to know where the person was going.
+
+We have not needed to know what was in the box.
+
+We could become interested in the accomplishment itself.
+
+And we could begin looking for other accomplishments with which it might have something in common.
+
+That is where the inquiry I call Fiche Ceathar begins for us.
+
+---
+
 ## The twelve chapters
 
 ### Part I — Becoming acquainted
