@@ -1,10 +1,14 @@
 # Myth Amháin — editorial inheritance and continuation
 
-## Checkpoint: 13 December 2026
+## Checkpoint: 13 December 2026 — Chapter One completed
 
-Canonical manuscript blob: dd3cbbdc00cde6c6309e8864025ed678f2e97959. The preface and twelve chapter outlines exist; the twelve chapters have not yet been written as full chapters. The reader-facing index has been created. The author requested repository-level continuity in case the originating conversation cannot continue. This handoff does not revise the manuscript.
+Canonical manuscript blob: 5f1ef5d10ce5729a1e1b0294e043a90b074f5e9b. The preface and Chapter One, **Between two nights**, are written; the twelve-chapter outline remains as the editorial architecture. Chapter One contains 3,826 words. The public reading edition has been updated. Chapters Two through Twelve remain to be written.
 
-Next writing entry, when authorised: read the entire preface and begin Chapter 1, **Between two nights**, as a fresh continuation rather than a repetition. The cumulative Five Teachings report and subsequent independent response have now been received. Read INDEPENDENT-DEBRIEF.md and the updated RESEARCH.md before developing the chapters. The five reports and provisional 337-entry treasury exist; comprehensive source verification and empirical validation remain outstanding.
+Next writing entry, when authorised: read the preface and Chapter One, then begin Chapter Two, **What you brought to the book**. Chapter One ends with a child waking and recognising somebody, asking what the child brought to that encounter. Develop common endowment without repeating the extent of the ordinary day, and without conflating equal dignity with identical capacities or circumstances. Move from individual histories to shared structural possibility, with appropriate care over historical and mathematical claims. Preserve the reader's freedom and the established voice.
+
+The cumulative Five Teachings report and independent response have been received. Read INDEPENDENT-DEBRIEF.md and RESEARCH.md. The provisional 337-entry treasury exists; comprehensive source verification and empirical validation remain outstanding.
+
+Chapter One has already developed anticipation, contextual sufficiency, embodied skill, unfinished demands, inherited conditions, assistance and listening, fluency, and the freedom not to cultivate continually. Do not recapitulate these as introductory lessons. Their later bearings can develop naturally.
 
 ## What this book is
 
