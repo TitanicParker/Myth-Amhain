@@ -22,4 +22,6 @@ Its one recommendation is a question addressed by each person to themselves:
 
 - [CONATIVE-DEBRIEF.md](CONATIVE-DEBRIEF.md) — independent rereading of completed Part I, exploring intention, purpose-relative sufficiency and the book's invitation to voluntary caring.
 
+- [CHAPTER-FOUR-DEBRIEF.md](CHAPTER-FOUR-DEBRIEF.md) — independent response to Chapter Four, including conative inheritance and integrity preceding defensibility.
+
 To resume in a new conversation, give the collaborator this repository and ask it to read these documents before proceeding. New decisions by the author supersede the handoff.
