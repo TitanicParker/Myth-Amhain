@@ -160,6 +160,374 @@ That is somewhere we can continue from.
 
 ---
 
+## Chapter One — Between two nights
+
+Somewhere in your day there was a moment when you discovered what kind of day it was going to be.
+
+Perhaps you heard rain against the window. Perhaps you remembered somebody was coming to visit. Perhaps you woke with the pleasant recognition that there was nothing you particularly needed to do.
+
+You will know better than I do what greeted you this morning.
+
+But I would like to draw your attention to something about the beginning of your day. Before very much of it had happened, quite a lot of it may already have become intelligible to you.
+
+You may have been lying in bed when you remembered an appointment. The appointment belongs to the afternoon. Yet there it is, participating in your morning. You may decide to get up a little earlier on account of it. Something that has not happened is already contributing to what is happening.
+
+And something that happened yesterday has probably made that possible. Somebody suggested a time. You agreed to it. An accomplishment of yesterday has become available this morning.
+
+You need not have thought about any of this in the terms in which we have just considered it.
+
+You were getting up.
+
+### A little of the morning
+
+Imagine that you are in the kitchen. You open a cupboard and discover that there is only one tea bag left.
+
+It is enough for you.
+
+Then you hear somebody coming down the stairs.
+
+Now the one tea bag may not be enough.
+
+Nothing has happened to the tea bag. What has changed is its adequacy to the developing circumstances. A sound from another part of the house has entered into your understanding of what is in the cupboard.
+
+You might call out and ask whether the other person would like tea.
+
+They tell you they are going straight out.
+
+The tea bag is enough again.
+
+We could leave the matter there. But I would like to stay in the kitchen for another moment.
+
+You have not had to count the tea bag three times. Its number has remained available throughout the little adventure. What has changed is what that number means for what you might do.
+
+And the person coming down the stairs did not have to explain why their arrival might have a bearing upon the contents of the cupboard. You had already acquired much of what enabled that relationship to become available. They could settle the matter with a few words.
+
+Consider how much of your life proceeds with this sort of economy.
+
+Somebody tells you that the window is open. If you have been looking for the source of a draught, that may be all you need to hear. If you are expecting a storm, the same words may furnish a reason to get up. If you are waiting for paint to dry, they may assure you that everything is as it should be.
+
+The words need not change for their bearing upon your day to change.
+
+The person speaking to you may know very little of what they have just made available to you. You have brought the words into relationship with something that was already available to you.
+
+Now imagine the kettle has boiled. You reach for a cup.
+
+There is an interesting difference between knowing where the cup is and taking it out of the cupboard. Your knowledge may be perfectly adequate while the cup remains out of reach. In taking it down, you encounter circumstances that your knowledge of its location did not need to contain.
+
+It may be behind another cup. You may have to move that one first. The handle may be facing away from you. Your hand finds a way to take hold of it.
+
+You could accomplish all of this while somebody was telling you a story.
+
+How much of the activity would you be able to describe afterwards?
+
+You might remember the story quite well and scarcely remember taking the cup from the cupboard. Yet you were sufficiently acquainted with the circumstances of the cupboard to get the cup out without breaking either of them.
+
+There are things that become intelligible in the movement of a hand. A cup is heavier than you expected. A lid is tighter than it appeared. A surface is hot. Your participation in what you are doing changes in relation to what becomes apparent.
+
+We do not need to supply an account of every adjustment before making it. We may not even possess the words with which to describe some of the adjustments we make.
+
+A person who has spent forty years working with wood may recognise something about a piece of timber in the course of drawing a plane across it. They may change the way they are working before a person standing beside them has noticed anything requiring a change.
+
+There is an education in that movement.
+
+The education is available to the craftsperson in a form that can be exercised upon the wood. Some of it may be difficult to make available to somebody who has never held a plane.
+
+We shall be doing ourselves a disservice if we confine our interest in intelligibility to the things we can readily put into words.
+
+### What gets through to us
+
+There are probably sounds in the vicinity of your present reading. There may be traffic outside. Something may be running in another room. You may have been aware of these sounds without being particularly occupied by them.
+
+Imagine now that amongst those sounds you hear glass breaking.
+
+Something in the surrounding activity becomes a matter of interest to you. You may stop reading and listen.
+
+You have not yet discovered what broke.
+
+Perhaps nothing in your own surroundings has broken. Perhaps the sound came from a television.
+
+There is room in our experience for the interval between recognising that something has happened and discovering what it was.
+
+The recognition can be quite definite while the understanding of its circumstances remains outstanding.
+
+This is a very familiar situation. Somebody calls your name from another room. You recognise that you are being called. You do not yet know what you are wanted for.
+
+Somebody tells you there has been a change of plan. You know enough to reconsider your arrangements. You may have to wait to discover what the new arrangements are.
+
+It is interesting that we can live quite adequately in the company of these little outstanding matters. We do not have to know everything about a situation to participate in it. We often know enough to discover what else needs to become known.
+
+Sometimes that is the most useful thing we have acquired.
+
+Imagine you have found a small key on the kitchen table. You do not recognise it. You pick it up and look at it.
+
+You may wonder whether it belongs to a visitor.
+
+If that possibility seems plausible, you could send a message to the person who visited yesterday. You need not settle the ownership of the key before making the enquiry. Indeed, the enquiry may be the most appropriate thing to do precisely because you have not settled it.
+
+Later in the day a reply arrives. The key belongs to somebody else.
+
+The little matter has been accompanying you for several hours. During most of those hours you have probably not been thinking about it. You were able to put it aside without pretending that it had been resolved.
+
+We have all sorts of arrangements with the unfinished contents of our lives. We make a note. We leave something on a table where we will see it. We ask somebody to let us know. Sometimes we simply wait.
+
+And occasionally an understanding becomes available to us while we are doing something entirely unrelated to the circumstances in which we first required it.
+
+We can become acquainted with this aspect of our lives without having to account for the origin of every understanding that arrives in this manner.
+
+For the moment, it is enough to notice how much of a day can remain available for continuation.
+
+### On the way somewhere
+
+Let us go out into the street.
+
+Suppose you are walking to a place you know well. You may be thinking about something quite unconnected with the journey. At a particular corner you turn without having had to consider the alternatives.
+
+The street you are entering belongs to your history. You have learned where it goes. You may have walked along it hundreds of times.
+
+Today there is a barrier across it.
+
+You stop.
+
+A very small part of the world has changed, and a considerable part of the journey you had expected to make may now require reconsideration.
+
+You look beyond the barrier. You discover that pedestrians can pass on the other side.
+
+The journey is available again.
+
+How long did that take?
+
+We could continue our walk and have forgotten all about the barrier by the time we arrived at our destination. Yet the journey has taken a slightly different course because of what became intelligible to us at the corner.
+
+Imagine instead that there is no way through. You will need to go another way.
+
+You may know another route. If you do not, you might ask somebody.
+
+They tell you to take the next left and go past the school.
+
+Now their contribution is participating in your journey. They may have lived in the neighbourhood for sixty years. A small portion of what has become available to them in those sixty years is being made available to you in a few seconds.
+
+You thank them and continue.
+
+You are still the person making the journey. The person who gave you the directions does not need to accompany you. Their contribution has entered into the circumstances through which you can proceed.
+
+Then you arrive at a junction with two roads going left. You look for the school.
+
+There it is.
+
+You have just made further use of something the stranger told you. The school has acquired a particular significance for you on this occasion. For the people inside it, the building has quite other significances. A child looking out of a window may be waiting for the end of a lesson. A teacher may be wondering whether the children have understood something.
+
+We are all in the vicinity of the same building.
+
+There is a world of intelligible activity taking place there that none of us needs to possess in its entirety.
+
+Your little journey may have required remarkably little of it. Yet you have participated in a world furnished with the accomplishments of many people.
+
+Consider the pavement you have been walking on. Somebody had to discover that a pavement was required. People had to make arrangements for it. Other people had to acquire the skills through which it could be built.
+
+Much of that history is of no immediate concern to you as you walk. Its accomplishment is available.
+
+You can walk to the school without being acquainted with the people who made the pavement.
+
+There is something rather moving about the extent to which human beings can contribute to one another's lives without ever meeting.
+
+We shall return to that.
+
+### In somebody's company
+
+Perhaps the reason for your journey was to meet a friend.
+
+You arrive a little before them. When they come in, you recognise them across the room.
+
+That recognition may happen before you have noticed very much about the expression on their face.
+
+Then, as they approach, something becomes apparent to you. They do not seem quite themselves.
+
+You are now in possession of something rather different from the knowledge that your friend has arrived. You have become available to a possible condition of the person who has arrived.
+
+You may be mistaken.
+
+They may simply be tired. They may have been looking for you and not seen you until the last moment.
+
+You greet them and they sit down.
+
+They tell you that something happened on the way.
+
+Now you have an opportunity to discover what you were not in a position to know when you first saw them.
+
+I would like to bring our attention to the few moments that follow.
+
+Your friend is speaking. You are listening.
+
+Part of what they say may remind you of an experience of your own. For a moment you may be occupied by that memory. You are already finding the words with which to tell them about it.
+
+Then you hear something that makes you realise that their experience is rather different from yours.
+
+You let your own story go for the time being.
+
+They continue.
+
+Perhaps they are looking for a way of describing what happened. They try a word and decide it is not quite the word they want. You have a suggestion, but before you make it they find a word of their own.
+
+Something about their experience becomes more apparent to you.
+
+It may also have become more apparent to them in the course of telling you.
+
+There are occasions when people discover what they mean through having an opportunity to speak. What they discover may be as new to them as it is to the person listening.
+
+I am sure you have had conversations in which something of this nature has occurred.
+
+Consider the activity of the listener in such a conversation. They are not merely receiving the finished products of another person's understanding. They may be in the company of that understanding while it is taking shape.
+
+A little silence can belong to that company.
+
+There are times when a person is quite adequately silent because something is becoming intelligible to them. If we fill the silence with a contribution of our own, we may change the circumstances in which that accomplishment was taking place.
+
+There are other times when a contribution is exactly what is needed.
+
+Learning to recognise the difference could occupy a considerable portion of a human life.
+
+You and your friend may talk for an hour. When you get up to leave, the events of the hour might be described very simply.
+
+We had a cup of coffee and a chat.
+
+And what an abundance of activity that little description can contain.
+
+You may have renewed your understanding of somebody you have known for thirty years. They may have discovered something about a circumstance they were finding difficult to understand. You may have made arrangements to do something together. There may have been a great deal of laughter.
+
+You may have acquired very little that you could regard as new knowledge. You may nevertheless be leaving in quite different company from the company in which you arrived.
+
+### The extent of an hour
+
+I have been selecting very small portions of an imaginary day for our attention.
+
+We could go into a shop and do the same thing. We could accompany somebody making a meal, repairing a bicycle, helping a child with homework or looking for a lost pair of glasses.
+
+We could sit with somebody who has received a letter they have been hoping to receive for months.
+
+The circumstances would be different. The particular things becoming intelligible would be different. We would find a tremendous variety in the contents of those lives.
+
+And each life would have an extent of intelligible activity far greater than the portion we had selected for our attention.
+
+Think of a person learning to drive.
+
+During an early lesson, a single junction may furnish enough activity to occupy nearly all of their available attention. They are trying to remember what they have been told. They are trying to relate the instruction to the circumstances in which they now find themselves. They are discovering the relationship between the movement of their feet and the movement of the car.
+
+Years later they may travel through that same junction while attending competently to the surrounding traffic.
+
+We would not ordinarily say that there was less intelligible activity in the later encounter merely because it required less conscious deliberation. Much of the education of the earlier encounter has become available in a more readily exercisable form.
+
+The person can now attend to things that they could scarcely have attended to during the first lesson.
+
+It is worth noticing this bearing of education upon the extent of a life. An acquisition does not merely furnish us with something else to know. It may change what we are subsequently free to notice.
+
+There are things a child can begin to discover once reading has become easy enough for them to attend to a story.
+
+There are things a musician can begin to explore once they no longer need to occupy most of their attention with finding the notes.
+
+We have all undergone developments of this nature. They may be so familiar to us that we no longer have much occasion to consider them as educational accomplishments.
+
+And there is no need to have undergone an impressive education to be acquainted with this phenomenon.
+
+Think of the ease with which you find your way around the place where you live.
+
+It would probably take a visitor a little while to become acquainted with the arrangements. They would have to ask you where things were. They might open the wrong drawer. They might be uncertain which door led outside.
+
+You inhabit an environment that has become extensively available to you.
+
+There are probably hundreds of little questions that you do not need to ask in the course of your day because at some earlier time something has become intelligible to you.
+
+That is part of the wealth with which you woke this morning.
+
+### This moment
+
+We have spent a little time together in an imaginary kitchen, on a street and in the company of a friend.
+
+All the while you have been somewhere else.
+
+Perhaps you are on a bus. Perhaps you are sitting in a room in which the light has changed since you began reading.
+
+You have been able to become acquainted with the kitchen without leaving the place where you are. You have been able to follow a journey without making it. You have been able to consider a conversation in which neither you nor I participated.
+
+You supplied much of the material for those encounters.
+
+I did not describe the shape of the cup. I did not tell you what the street looked like. I did not tell you what your friend was wearing.
+
+You may have furnished some of those details for yourself. Or you may have followed everything quite adequately without furnishing any of them.
+
+We have had no need to inhabit identical imagined circumstances in order to become acquainted with the same consideration.
+
+And something else has been happening.
+
+The encounter with the cup has remained sufficiently available for us to make use of it after leaving the kitchen. Our little consideration of the unfinished has become available to us again in the conversation with the friend.
+
+You have not needed to return to the beginning of the chapter on each occasion.
+
+What we have already accomplished together has been entering into the conditions of what we can accomplish now.
+
+Our reading has a history.
+
+It is a very short history in comparison with the history you brought to it. Nevertheless, there are things I can say to you now that I could not have said with quite the same economy at the beginning of our acquaintance.
+
+And when you put the book down, something of this encounter may remain available to you.
+
+You may be getting a cup out of the cupboard tomorrow when you remember our imaginary kitchen. For a moment, you may notice an aspect of what you are doing that would ordinarily have passed without attention.
+
+I do not need to be there.
+
+Nor do you need to remember everything we have said.
+
+Something can have become available to you here that acquires a further bearing in circumstances of your own.
+
+### The other night
+
+Eventually the day draws towards its conclusion.
+
+Perhaps you are tired. You remember something you intended to do. You decide it can wait until tomorrow.
+
+There is a great deal you cannot recall about the day. You may not remember every person you passed on the street or every sentence you exchanged. You may not be able to reconstruct the order in which you accomplished a number of quite ordinary things.
+
+That does not mean they were absent from the life you lived.
+
+You were there for the little alterations that the day required. You were there for the moments in which something became apparent to you. You may have been surprised, disappointed, delighted or bewildered. Some things were readily intelligible. Other things may still be awaiting an understanding.
+
+And there may be days when very little seems to have been accomplished.
+
+A person who has been ill may have spent most of a day in bed. A bereaved person may have found it difficult to attend to anything beyond their immediate circumstances. Another person may have spent the day pleasantly doing nothing in particular.
+
+We have no reason to regard these lives as less worthy of our attention. Nor have we established a measure of a good day by counting what became intelligible during it.
+
+I am interested in the fact that this is where our human lives are being lived.
+
+Our inquiry has not given us another sixteen hours to occupy. It has not required us to find a place in the day for the exercise of intelligibility.
+
+We have been becoming acquainted with the day itself.
+
+That is why there is a difference between telling somebody that intelligibility is an activity that never ends and enabling them to recognise that it is already happening.
+
+The first invites us to contemplate a duration.
+
+The second brings us into the vicinity of our present life.
+
+We need not be continually attending to the phenomenon for it to be there. We can become absorbed in music. We can enjoy somebody's company. We can spend an afternoon watching the sea without concerning ourselves with the education that has made the afternoon available to us in the way it is.
+
+There is no need for this book to follow you around insisting that you notice what you are doing.
+
+It is enough that we have somewhere to return to when we become interested in it.
+
+And now I would like to ask you to consider a child who is waking somewhere in the world.
+
+The child has not yet acquired many of the intelligibilities that are available to you. The language of the household may be quite different from yours. The day that lies ahead may furnish experiences of which you know nothing.
+
+Somebody comes into the room.
+
+The child recognises them.
+
+What has that child brought to the encounter?
+
+We have arrived at our next subject.
+
+---
+
 ## The twelve chapters
 
 ### Part I — Becoming acquainted
