@@ -18,4 +18,6 @@ Its one recommendation is a question addressed by each person to themselves:
 - [CONTINUATION.md](CONTINUATION.md) — editorial charter, conceptual inheritance and live checkpoint.
 - [RESEARCH.md](RESEARCH.md) — source map, evidence boundaries and independent research handoff.
 
+- [INDEPENDENT-DEBRIEF.md](INDEPENDENT-DEBRIEF.md) — full response to the project's debrief, preserving new conceptual and editorial contributions after the five-teachings investigation.
+
 To resume in a new conversation, give the collaborator this repository and ask it to read these documents before proceeding. New decisions by the author supersede the handoff.
