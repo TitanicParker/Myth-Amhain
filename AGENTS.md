@@ -1,6 +1,6 @@
 # Continuation instructions — Myth Amháin
 
-Read README.md, CONTINUATION.md, RESEARCH.md, INDEPENDENT-DEBRIEF.md, CONATIVE-DEBRIEF.md and the entire Myth Amháin.md before writing. These files preserve the author's intentions; they do not authorise autonomous changes. The canonical filename is **Myth Amháin.md** (with fada). Never rename it or append version suffixes. Git history is the version record. The public index.html is a derivative reading edition; keep it in sync when publishing manuscript changes.
+Read README.md, CONTINUATION.md, RESEARCH.md, INDEPENDENT-DEBRIEF.md, CONATIVE-DEBRIEF.md, CHAPTER-FOUR-DEBRIEF.md and the entire Myth Amháin.md before writing. These files preserve the author's intentions; they do not authorise autonomous changes. The canonical filename is **Myth Amháin.md** (with fada). Never rename it or append version suffixes. Git history is the version record. The public index.html is a derivative reading edition; keep it in sync when publishing manuscript changes.
 
 The book makes exactly one substantive recommendation: *Is this good for my intelligibility?* Invite the reader to ask themselves and consider their own response. Other practices are resources, not prescriptions. Do not acquire authority over the reader.
 
@@ -17,3 +17,5 @@ Protect the reader's own educational difficulty while removing difficulty introd
 ## Conative intention — 13 December 2026
 
 The literary undertaking invites a voluntary concern, not merely understanding or assent. Acquaintance can furnish appreciation; appreciation can furnish intention; the reader's caring and willing remain their own accomplishments. Preserve the pleasure of recognition without manufacturing enthusiasm. Conation (purposes, interests, desires and intentions) can organise intelligibility; intelligibility can educate conation; reality can challenge both. Distinguish the purpose in relation to which a demand arises from the structural accomplishment resolving it. Not every demand is deliberately originated. Do not add conation as a fourth dimension of the Fifty-Four, or treat conative, epistemic, ethical and developmental inquiries as structural coordinates. Let ordinary experience carry the distinction before introducing technical vocabulary.
+
+Integrity precedes defensibility: the defensibility of the undertaking should be a consequence of its integrity. Investigate whether a proposition is adequate, not how to establish it regardless of encounter. Humanity inherits concerns as well as accomplished understandings. Acquired intentions, like acquired intelligibilities, can be reconsidered. Protect the reader's freedom to acquire and develop a concern without prescribing its future.
