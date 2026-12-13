@@ -1,9 +1,15 @@
 # Continuation instructions — Myth Amháin
 
-Read README.md, CONTINUATION.md, RESEARCH.md and the entire Myth Amháin.md before writing. These files preserve the author's intentions; they do not authorise autonomous changes. The canonical filename is **Myth Amháin.md** (with fada). Never rename it or append version suffixes. Git history is the version record. The public index.html is a derivative reading edition; keep it in sync when publishing manuscript changes.
+Read README.md, CONTINUATION.md, RESEARCH.md, INDEPENDENT-DEBRIEF.md and the entire Myth Amháin.md before writing. These files preserve the author's intentions; they do not authorise autonomous changes. The canonical filename is **Myth Amháin.md** (with fada). Never rename it or append version suffixes. Git history is the version record. The public index.html is a derivative reading edition; keep it in sync when publishing manuscript changes.
 
 The book makes exactly one substantive recommendation: *Is this good for my intelligibility?* Invite the reader to ask themselves and consider their own response. Other practices are resources, not prescriptions. Do not acquire authority over the reader.
 
 Write in the established first-person conversational voice, Irish/British spelling, with deliberate local accomplishments and downhill fluency. Do not turn the book into a technical manual, motivational tract, comparative religion survey or doctrine. Do not repeat the preface in each chapter. Preserve the reader's freedom and distinguish experience, hypothesis, evidence and theology.
 
 At each authorised writing checkpoint, update CONTINUATION.md with what actually changed, the next precise entry point and outstanding research. Do not claim unseen sources or completed research. Keep the independent Five Teachings inquiry separate; assimilate only material actually received and examined. Preserve existing prose unless revision is requested.
+
+## Additional editorial commitments — 13 December 2026
+
+Keep three inquiries distinct: Fiche Ceathar (constitution of completed accomplishment), practical treasury (conditions and activities of cultivation), Myth Amháin (wellbeing of intelligibility). Do not assign whole practices to cells or infer goodness from completion, fluency or efficacy. The cultural intention must remain open to correction of the structural theory.
+
+Protect the reader's own educational difficulty while removing difficulty introduced by the author. Fluency is not evidence of truth and must not secure allegiance. Explore the education of the unfinished, relevance, embodied understanding, education of desire, social and material conditions, the freedom not to cultivate, and the difference between inward correction and outward ethical repair. The question can examine its own application; preserve its first-person character and never turn it into a judgement of others. Assistance can protect the conditions of discovery without supplying its content. Let the implications develop through the chapters, not through an encyclopaedic expansion of the preface.
