@@ -528,6 +528,498 @@ We have arrived at our next subject.
 
 ---
 
+## Chapter Two — What you brought to the book
+
+The child did not choose to be born into that household.
+
+The person coming into the room may have been there on the day the child was born. They may have held the child before there was any recognition of them as a particular person.
+
+Since then, an acquaintance has been developing.
+
+There was a time when the voice of that person was amongst the unfamiliar sounds of a newly encountered world. Now the sound of the voice may be sufficient for the child to know who is coming.
+
+Much has happened between those two occasions.
+
+And I would like to become acquainted with a distinction that we can make there.
+
+The child has acquired a familiarity with the voice. The child has also had available to them the possibility of acquiring a familiarity.
+
+These are two different things.
+
+The person whose voice it is has contributed extensively to the first. They have been speaking in the child's company. They have been furnishing occasions for the child to become acquainted with them.
+
+But there is something the child has brought to those occasions.
+
+Had the child been born into another household, other voices might have become familiar. The history of the acquaintance would have been different.
+
+What interests me is something we can consider in common between the two possible histories.
+
+There is an acquaintance to be developed.
+
+### Before the answer
+
+Imagine an adult sitting beside a child at a table. They have placed three wooden blocks in front of them.
+
+The child has been playing with the blocks.
+
+The adult puts one of them into a little bag and closes the bag.
+
+The child looks at the two remaining blocks.
+
+The adult asks where the other one is.
+
+The child points to the bag.
+
+We could consider what the child knows about the whereabouts of the block. But I would like us to consider something else for a moment.
+
+The child can follow the disappearance of something without losing everything that was intelligible about it before it disappeared.
+
+There is still a block to be accounted for. The bag has become intelligible in relation to that block. And the child's gesture makes that relationship available to the adult.
+
+We need not know precisely what the child thought. We need not assume that every child at a particular age would accomplish the same thing.
+
+We have an opportunity here to notice something about an accomplishment that a child may make long before they are in a position to explain its constitution.
+
+The adult could perform the little adventure with a coin instead of a block. They could use a box instead of a bag.
+
+And we could imagine another child in another part of the world accomplishing something corresponding to what we have just encountered, without having seen our particular blocks or heard a word of our conversation.
+
+The circumstances can be different while something about the accomplishment remains recognisable to us.
+
+This is going to be important.
+
+When we consider the extent of what a child has to acquire, we may be inclined to think principally of the things that are not yet available to them.
+
+They do not yet know the names of the months. They cannot yet find their way to the town where their grandparents live. They have not yet acquired many of the skills that enable an adult to live independently.
+
+But imagine trying to teach the child the name of something without there being a possibility of making a distinction available to them.
+
+You point to a cat.
+
+The sound you make is unfamiliar to the child.
+
+There are other things in the vicinity of the cat. There is a chair on which the cat is sitting. There is a little movement of its tail.
+
+In the course of further encounters, the child may become acquainted with what the sound has been used to distinguish.
+
+Eventually another cat appears.
+
+The child uses the word.
+
+Something rather wonderful has happened. The word has become available beyond the circumstances in which it was acquired.
+
+We might ordinarily be interested in the fact that the child has learned a word. We are also interested in what the child has had available in the course of learning it.
+
+The educational undertaking could proceed because the child's encounters were capable of furnishing something for further encounters.
+
+The acquisition is now theirs.
+
+### What we can share
+
+Let us imagine that there are two people reading this book.
+
+They were born on the same day. One has spent most of their life in a little coastal town. The other has lived in a large city.
+
+They have not met.
+
+The first person may have an extensive acquaintance with the sea. They may be familiar with changes in its appearance that the other person would scarcely notice.
+
+The second person may have an extensive acquaintance with the transport system of the city. They may be able to make a journey involving several changes without finding it particularly demanding.
+
+Each has acquired things that the other has not.
+
+Now suppose I say something quite simple to both of them.
+
+The meeting is on Tuesday, not Wednesday.
+
+Both readers can recognise the alteration I have made.
+
+They may have imagined quite different meetings. They may have made quite different arrangements for attending them.
+
+Yet we can consider something in common between their encounters with the sentence.
+
+Something that had been available as Wednesday has been displaced by Tuesday.
+
+We have not needed to make their lives alike to make the alteration available to both.
+
+That is part of the possibility of writing a book.
+
+I can make a distinction available to somebody without supplying the entirety of the experience in which they will receive it. They may bring things into relationship with my words that I had no occasion to consider while writing them.
+
+You may recognise something in a sentence of this book because of a conversation you had with your father thirty years ago.
+
+Somebody else may recognise it because of something that happened at work yesterday.
+
+Neither of those experiences belongs to the history of the other reader.
+
+Neither belongs to mine.
+
+And both readers may be quite adequately in company with me.
+
+There is a kind of intimacy available here that does not require the removal of our differences.
+
+We can make something intelligible to one another without becoming interchangeable.
+
+### The wealth of an acquaintance
+
+Imagine a mechanic and a nurse who have brought their cars to the same set of traffic lights.
+
+The mechanic hears a sound from the engine.
+
+Something about the sound may immediately be intelligible to them as a reason to investigate the condition of the car.
+
+The nurse may hear a similar sound without discovering very much about it.
+
+Now imagine the two people in the company of somebody who has become unwell.
+
+The nurse may recognise something in the circumstances that the mechanic would not know how to regard.
+
+Their respective educations have furnished them with different possibilities of recognition.
+
+We could spend a long time in the company of either of these people discovering what they have acquired. We would find that much of what is available to them is also unavailable to us.
+
+But we would have to be careful about the significance we attached to that discovery.
+
+Suppose the mechanic goes home and spends the evening with a grandchild. The grandchild is making something out of cardboard.
+
+The mechanic has no idea what it is.
+
+The child begins to explain.
+
+For a little while, the child is in possession of something the mechanic would like to understand.
+
+How naturally we move between these positions!
+
+A person may spend the morning being consulted about matters of considerable difficulty and the afternoon asking a child what something means.
+
+We do not have to establish who is the more intelligent person before the conversation can proceed.
+
+We need only have some way of making what is available to one of them available to the other.
+
+And we should not mistake the extent of a person's education in a particular field for the extent of the life they are living.
+
+A scientist may spend an afternoon discovering something of extraordinary significance to science. Somewhere else a child may spend an afternoon discovering that they have made a friend.
+
+We could describe the scientific achievement in a way that would enable other scientists to appreciate its significance. We might award it a prize.
+
+But that prize would tell us remarkably little about the afternoon that the child had.
+
+The child is not living a diminished version of the scientist's life.
+
+They are living a life whose particularity we have not been furnished with by our knowledge of the scientist.
+
+This is a distinction I would like us to have available throughout the book.
+
+We can recognise differences of achievement without arranging the people who achieve them in an order of human worth.
+
+There are circumstances in which it is very important to know what a person is capable of doing. I would like the person who repairs my brakes to know what they are doing. A child who requires particular educational assistance should have the benefit of a careful understanding of their needs.
+
+Our concern with a common endowment does not remove the need for such distinctions.
+
+It enables us to make them without turning them into a judgement upon the significance of a person's existence.
+
+### The relationship in the triangle
+
+I would like to take us somewhere we can encounter the distinction between an acquisition and something that does not depend upon the particular history of its acquisition.
+
+Imagine a triangle with one square corner.
+
+Two of its sides meet at that corner. The third side lies opposite it.
+
+Suppose the first two sides are three and four units long. The third side is five units long.
+
+Three times three is nine. Four times four is sixteen.
+
+Nine and sixteen together make twenty-five.
+
+And five times five is twenty-five.
+
+There is a relationship between the lengths of those sides that mathematicians express in a familiar theorem.
+
+In a right-angled triangle in ordinary flat geometry, the square of the length of the longest side is equal to the sum of the squares of the lengths of the other two sides.
+
+You may have become acquainted with this relationship many years ago. You may remember the person who first helped you understand it.
+
+Another reader may be becoming acquainted with it now.
+
+Something new has happened for the second reader that did not have to happen again for the first.
+
+But we have not acquired two different mathematical relationships on account of the difference in our educational histories.
+
+There is something in the triangle that does not depend upon the age at which it became intelligible to us.
+
+Imagine a person who lived thousands of years ago becoming acquainted with the relationship between the numbers three, four and five in connection with a right angle.
+
+Imagine a child becoming acquainted with that relationship a thousand years from now.
+
+We are in a position to contemplate something quite remarkable.
+
+The discovery can belong to a moment in the history of a particular person without the relationship discovered belonging exclusively to that moment.
+
+The people involved need never have been alive together.
+
+They need never have shared a language.
+
+One of them may have learned about the relationship in connection with an undertaking quite unfamiliar to the other.
+
+Yet there is a relationship whose mathematical validity does not change with their circumstances.
+
+I do not want to pass too quickly from this example to a claim about the nature of the human mind. A mathematical invariant does not establish that the structures through which we become acquainted with it are themselves invariant.
+
+But it enables us to become acquainted with what we mean when we entertain the possibility of an invariance.
+
+There are histories of discovery. There are also things whose validity is not altered by the histories through which they are discovered.
+
+And now we can bring that distinction a little closer to the reading of this book.
+
+### Across a language
+
+Suppose somebody is making a translation of the following sentence.
+
+The meeting is on Tuesday, not Wednesday.
+
+They may have to arrange the words quite differently from the way I have arranged them. They may be working with an alphabet that bears little resemblance to the one you are reading.
+
+There are even languages for which the written expression need not be arranged in an alphabet at all.
+
+The translator may have to consider the manner in which the language makes distinctions of time available. They may have to take account of an idiom or something about the circumstances that the original writer could leave unspoken.
+
+But there is something the translator is attempting to preserve.
+
+The person reading the translation should be able to recognise that Tuesday, rather than Wednesday, is the day of the meeting.
+
+We are not trying to preserve the appearance of the original sentence.
+
+We are trying to make an accomplishment available through a different arrangement of language.
+
+There is a great deal of skill in doing that well.
+
+Sometimes there is no expression in the second language that quite furnishes what the first expression furnished. Sometimes a joke will have to be approached quite differently. A poem may make use of relationships that depend upon the sounds of particular words.
+
+Translation may require further accomplishments to make something available that could be made available quite economically in the original language.
+
+And a translator may discover that a particular bearing of the original cannot adequately be preserved.
+
+These difficulties are part of what makes the undertaking so interesting to us.
+
+They help us distinguish the means through which something becomes intelligible from what the means are attempting to make intelligible.
+
+If you and I speak different languages, we may require assistance before we can converse.
+
+We need not conclude that we require two different sorts of human intelligibility in order to become acquainted with one another.
+
+Imagine that we are trying to carry a table through a doorway.
+
+I indicate that you need to lift your end a little.
+
+You understand what is required.
+
+We have accomplished something together.
+
+Our respective languages need not have participated in the encounter in the manner in which they are participating in this book.
+
+Some of the possibilities we have become acquainted with through reading are available to us through our participation in the circumstances themselves.
+
+Something is too far to the left.
+
+Something will not fit.
+
+Something is now enough.
+
+These are quite ordinary things for human beings to be able to recognise.
+
+We may have very different histories of encountering them.
+
+### A question concerning our inheritance
+
+Suppose that an archaeologist discovers an object that was made by a human being many thousands of years ago.
+
+There is a little opening in the object.
+
+The opening has been fashioned with considerable care.
+
+We do not yet know what it was for.
+
+The archaeologist may spend years becoming acquainted with the circumstances in which it was made. They may discover corresponding objects. They may come across evidence that alters their understanding of its use.
+
+But there is a possibility implicit in the undertaking itself.
+
+Somebody who is alive today may become acquainted with something that was intelligible to somebody who lived many thousands of years before them.
+
+They may discover that the opening was made to accommodate another object. They may discover why it was of a particular size.
+
+We need not know the name of the person who made it.
+
+We may not know anything about their understanding of the universe. We may not know what they regarded as the purpose of human life.
+
+Something of their undertaking may nevertheless become available to us.
+
+The object can survive the person. The possibilities of recognition through which we investigate it are available in a different life.
+
+This brings us to a question that has occupied much of the research out of which this book has developed.
+
+What is there about the constitution of intelligible accomplishment that might be common to the person who fashioned the object and the person who is now investigating it?
+
+We know that the circumstances of human life have changed enormously.
+
+We know that people can acquire capacities through education that were unavailable to their ancestors in the same form.
+
+We should allow for the possibility of developments in human capacities themselves.
+
+But a change in the means of exercise does not necessarily constitute a change in everything that is exercised.
+
+A child learning to read on a screen has different equipment from a child learning to read from a slate.
+
+Both may recognise that something they expected to find in a sentence has not been supplied.
+
+We can consider the possibility that there is something structurally common to their accomplishments without denying the differences in the circumstances of their learning.
+
+How far does that commonality extend?
+
+Could we become acquainted with a relatively small number of distinguishable forms through which an immense variety of intelligible accomplishments become available?
+
+And could some of those forms be recognised in the accomplishments of people separated from one another by thousands of years?
+
+I have a strong interest in that possibility.
+
+We shall be investigating it later in the book.
+
+I use the expression *the Great Human Invariant* to name the proposed common structural inheritance towards which that investigation is directed.
+
+The name is not a demonstration of the proposition.
+
+We have much to discover about the nature and extent of what we share. We have much to discover about the circumstances under which particular capacities develop.
+
+For the purposes of our present conversation, however, we have already become acquainted with something of immediate significance.
+
+We can participate in corresponding intelligible accomplishments without possessing corresponding lives.
+
+That has been happening between us.
+
+### The particularity of a person
+
+There is a temptation, when we become interested in something human beings have in common, to allow our enthusiasm for the commonality to obscure the particularity of the people in whom it becomes apparent.
+
+I would like us to travel in the other direction.
+
+Imagine two children learning to tie a knot.
+
+They may both become quite proficient at it.
+
+One may remember sitting on the floor with an older brother who had learned how to do it that morning.
+
+The other may have been taught by a person whose company they remember with great affection.
+
+The knot may be tied in precisely the same manner by both children.
+
+Yet the accomplishment has entered into two different histories of human relationship.
+
+The ability to tie the knot does not exhaust what happened.
+
+And neither child's experience needs to be reproduced in the life of the other.
+
+We can recognise something common to their acquisitions while allowing the histories of those acquisitions to retain their significance.
+
+There is something further we can notice.
+
+The children may eventually put the acquisition to quite different uses.
+
+One may spend a portion of their life sailing. The other may rarely have occasion to tie that particular knot again.
+
+The acquisition does not prescribe the adventure of the person who acquires it.
+
+This is of considerable importance to a teacher.
+
+We can make something available to a child without determining the life through which it will subsequently be exercised.
+
+And if we discover more about the structural possibilities we share, we need not become any more ambitious about determining what other people should accomplish through them.
+
+The commonality may give us a better opportunity to assist.
+
+It does not give us ownership of the person assisted.
+
+Imagine a library containing books in many languages.
+
+A great deal of what you would find there has become available because human beings were able to acquire things from other human beings.
+
+But the contents of the library have also developed because people did not confine their accomplishments to the things they received.
+
+Somebody was able to do something further.
+
+The common possibility of acquiring and exercising intelligibility is compatible with the originality of a life.
+
+Indeed, something of the wealth of our inheritance lies in the fact that people have exercised their endowment differently.
+
+We have not been given a world in which everybody knows everything that everybody else knows.
+
+There are things that you may discover in your particular circumstances that I could never discover in mine.
+
+I may be able to receive something from you on account of that difference.
+
+### Here we are
+
+I would like us to return to the book itself.
+
+I have no idea how old you are.
+
+I do not know what sort of education you received. I do not know whether you learned to read in the language in which you are reading these words or whether you acquired it much later.
+
+I do not know what has brought you to the book.
+
+There are things about your experience that you could make available to me only through a considerable period of acquaintance.
+
+And we have been getting along.
+
+We have considered children, a mechanic and a nurse, a triangle, a translator and an object made by somebody whose name we may never know.
+
+There has been a considerable variety in the contents of our conversation.
+
+Yet I have had no need to change the fundamental nature of what I am doing in order to bring each of those things into our company.
+
+I have been attempting to make something intelligible to you.
+
+And something has been available on your side of the encounter that no amount of writing on my part could replace.
+
+I cannot perform your recognition of a distinction for you.
+
+I can furnish you with the circumstances of a distinction. I can arrange the words with some care. I can draw upon what we have already made available to one another.
+
+There is an accomplishment that belongs to your reading.
+
+You may also discover that you disagree with something I have said.
+
+In that case, something may have become intelligible to you about the inadequacy of my contribution. You have not ceased to participate in our inquiry by arriving at a different understanding from mine.
+
+There is no requirement that I should be able to anticipate everything that will become intelligible to you through your encounter with these words.
+
+You are making use of something that belongs to the activity of your life.
+
+And there is something extraordinarily generous about the fact that we can enter into company in this manner without knowing one another's histories.
+
+I want you to recognise that the endowment with which we are concerned is not something I am trying to furnish you with through this book.
+
+You brought it to the book.
+
+Whatever assistance I can offer will be exercised in relationship with it.
+
+Now consider what we have been doing over the last few moments.
+
+You have been following the meaning of what I have written.
+
+While doing so, you have made distinctions. You have retained things that became available several pages ago. You have brought them into relationship with things that have only just become available.
+
+Perhaps you have enjoyed an example. Perhaps you have found a particular consideration difficult.
+
+There has been a great deal happening in the course of getting to the meaning.
+
+And because we have been getting to the meaning, much of that activity has had very little occasion to become a matter of interest to us in its own right.
+
+We have become acquainted with something we share.
+
+I would now like us to turn towards the activity itself.
+
+---
+
 ## The twelve chapters
 
 ### Part I — Becoming acquainted
