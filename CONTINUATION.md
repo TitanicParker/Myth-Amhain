@@ -1,10 +1,10 @@
 # Myth Amháin — editorial inheritance and continuation
 
-## Checkpoint: 12 December 2026
+## Checkpoint: 13 December 2026
 
 Canonical manuscript blob: dd3cbbdc00cde6c6309e8864025ed678f2e97959. The preface and twelve chapter outlines exist; the twelve chapters have not yet been written as full chapters. The reader-facing index has been created. The author requested repository-level continuity in case the originating conversation cannot continue. This handoff does not revise the manuscript.
 
-Next writing entry, when authorised: read the entire preface and begin Chapter 1, **Between two nights**, as a fresh continuation rather than a repetition. The independent research is still at the first Urantia instalment; receive and read further instalments when supplied. No need to hold up the experiential chapters for the eventual research synthesis.
+Next writing entry, when authorised: read the entire preface and begin Chapter 1, **Between two nights**, as a fresh continuation rather than a repetition. The cumulative Five Teachings report and subsequent independent response have now been received. Read INDEPENDENT-DEBRIEF.md and the updated RESEARCH.md before developing the chapters. The five reports and provisional 337-entry treasury exist; comprehensive source verification and empirical validation remain outstanding.
 
 ## What this book is
 
@@ -47,3 +47,21 @@ The existing outline in the manuscript is authoritative. Part I (1 Between two n
 ## Checkpoint discipline
 
 On each authorised continuation, read actual manuscript, identify what has already become available, develop the next distinct bearing through concrete experience, and review for unnecessary reader repair. Preserve earlier prose unless revision is requested. Keep research notes separate from reader-facing prose. Update this checkpoint with actual completion and next entry, not promises of autonomous future work. The book's subject continues; the writing requires an actual collaborator and request.
+
+## Acquisitions from the encounter of the two investigations — 13 December 2026
+
+The full independent response is preserved in [INDEPENDENT-DEBRIEF.md](INDEPENDENT-DEBRIEF.md). It was elicited after the original research, which deliberately withheld our framework. These are interpretive developments, not empirical verification. Preserve the independence of the three inquiries: structural accomplishment (Fiche Ceathar), cultivation (the practical treasury), and wellbeing (Myth Amháin). A coherent falsehood or efficient prejudice may propagate; efficacy is not goodness. Distinguish intelligibility, truth, warrant and wisdom. The book can survive correction of the Fifty-Four.
+
+The education of the unfinished: sustaining an outstanding demand without forcing false settlement can be an acquired proficiency. Patience may protect the conditions of a future intelligibility. Relevance concerns what deserves attention now, what can remain unresolved and what requires action rather than more introspection. Bodily participation is not merely support for cerebral activity: skilled movement, touch and listening can constitute understanding. The education of desire concerns what comes to matter, not just what becomes known.
+
+The question can consider its own exercise. Present acquisitions also participate in its answer; it does not automatically transcend prejudice or fear. Preserve revisability, external evidence, expertise, practical constraints and the freedom to rest or enjoy life without optimisation. The first-person question is not a warrant to judge another person's experience. No ranking, scoring or commercial promises. The exploratory dimensions of wellbeing in the debrief are resources for exposition, not a second curriculum or validated scale.
+
+Ethics: dishonesty can propagate a demand for repair through other people's plans and expectations. An inward recognition of one's wrongdoing does not necessarily correct the false information still circulating; external action may be needed. Another person is not merely material for one's education. Their dignity and welfare need not be justified by developmental benefit. Care for shared conditions includes material security, time, access, freedom from coercion and appropriate institutional responsibility. Equal worth does not mean equal opportunity.
+
+Assistance has four distinguishable contributions: supplying understanding, opening a possibility, cultivating a capacity, protecting conditions of discovery. Restraint can protect another's opportunity without abandoning care. This is a possible theological bearing, not proof of divine operation. Distinguish arrival, adequacy, attribution and subsequent integration of insight. The third accomplishment may arise in a different person and propagate across generations without the original contributor's knowledge. Humanity inherits conditions for accomplishments as well as accomplished content. Meaning may conceal histories of care, cooperation, assistance and restraint as well as structure.
+
+Downhill reading: distinguish needless reader repair from genuine educational difficulty. Do not remove the reader's own accomplishment or make fluent rhetoric a substitute for evidence. The reader may follow us and disagree; that is consistent with our intention. The book should not have to know what its reader will become in order to contribute to their becoming.
+
+### Distribution across the existing chapters
+
+Keep the preface and existing twelve-chapter architecture intact at this checkpoint. Develop the new bearings organically: Chapters 1–3 ordinary day, embodied commonality and concealed histories of proficiency; Chapter 4 completed accomplishments versus practices and evaluation; Chapter 5 restrictive as well as beneficial propagation, generativity and desire; Chapter 6 governing authority, revisability and forgiveness without erasure; Chapter 7 relevance, wellbeing, physical and social conditions and freedom not to optimise; Chapter 8 listening, intergenerational propagation, dignity and ethical repair; Chapter 9 the unfinished, patience, truth and discernment; Chapter 10 selected treasury resources, differences as wealth; Chapter 11 four contributions of assistance and originality; Chapter 12 shared environments and protection from coercion. No need to mention all findings at once or turn them into headings in reader-facing prose.
