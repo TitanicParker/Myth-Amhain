@@ -1,14 +1,14 @@
 # Myth Amháin — editorial inheritance and continuation
 
-## Checkpoint: 13 December 2026 — Chapter One completed
+## Checkpoint: 13 December 2026 — Chapter Two completed
 
-Canonical manuscript blob: 5f1ef5d10ce5729a1e1b0294e043a90b074f5e9b. The preface and Chapter One, **Between two nights**, are written; the twelve-chapter outline remains as the editorial architecture. Chapter One contains 3,826 words. The public reading edition has been updated. Chapters Two through Twelve remain to be written.
+Canonical manuscript blob: 8779b30ad526a6006177c7b4a819f0ad0e40f7f9. The preface and Chapters One and Two are written. Chapter One, **Between two nights**, contains 3,826 words. Chapter Two, **What you brought to the book**, contains 3,975 words. The public reading edition has been updated. Chapters Three through Twelve remain to be written; the original twelve-chapter outline remains as the editorial architecture.
 
-Next writing entry, when authorised: read the preface and Chapter One, then begin Chapter Two, **What you brought to the book**. Chapter One ends with a child waking and recognising somebody, asking what the child brought to that encounter. Develop common endowment without repeating the extent of the ordinary day, and without conflating equal dignity with identical capacities or circumstances. Move from individual histories to shared structural possibility, with appropriate care over historical and mathematical claims. Preserve the reader's freedom and the established voice.
+Next writing entry, when authorised: read the preface and Chapters One and Two, then begin Chapter Three, **On the other side of meaning**. Chapter Two ends by directing attention towards the activity ordinarily concealed by the reader's occupation with meaning. Develop the distinction between meaningful content and structural accomplishment through new experiential examples; do not jump prematurely to the complete formal grammar or repeat the common-endowment argument. The Matrix metaphor concerns the intelligible environment, not denial of external reality. Preserve the reader's freedom and established voice.
 
 The cumulative Five Teachings report and independent response have been received. Read INDEPENDENT-DEBRIEF.md and RESEARCH.md. The provisional 337-entry treasury exists; comprehensive source verification and empirical validation remain outstanding.
 
-Chapter One has already developed anticipation, contextual sufficiency, embodied skill, unfinished demands, inherited conditions, assistance and listening, fluency, and the freedom not to cultivate continually. Do not recapitulate these as introductory lessons. Their later bearings can develop naturally.
+Chapter One has already developed anticipation, contextual sufficiency, embodied skill, unfinished demands, inherited conditions, assistance and listening, fluency, and the freedom not to cultivate continually. Chapter Two distinguishes endowment from acquisition, shared forms from particular histories, competence from human worth, and mathematical invariance from the still-open question of structural invariance. It uses translation, cooperative nonverbal activity, a hypothetical archaeological encounter and the reading itself to explore commonality. Do not recapitulate these as introductory lessons. The Great Human Invariant is a proposed common structural inheritance, not an empirically established exhaustive taxonomy. No specific historical claim about the dating of the Pythagorean theorem was introduced; the examples concerning ancient learners and artefacts are hypothetical.
 
 ## What this book is
 
