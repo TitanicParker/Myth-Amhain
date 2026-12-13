@@ -20,4 +20,6 @@ Its one recommendation is a question addressed by each person to themselves:
 
 - [INDEPENDENT-DEBRIEF.md](INDEPENDENT-DEBRIEF.md) — full response to the project's debrief, preserving new conceptual and editorial contributions after the five-teachings investigation.
 
+- [CONATIVE-DEBRIEF.md](CONATIVE-DEBRIEF.md) — independent rereading of completed Part I, exploring intention, purpose-relative sufficiency and the book's invitation to voluntary caring.
+
 To resume in a new conversation, give the collaborator this repository and ask it to read these documents before proceeding. New decisions by the author supersede the handoff.
