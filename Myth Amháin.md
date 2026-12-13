@@ -2240,6 +2240,616 @@ We are going to become interested in what remains available.
 
 ---
 
+## Chapter Five — What remains available
+
+The second box need not be the same size as the first.
+
+The passage may be a little wider. The person carrying the box may be somewhere they have never been before.
+
+And yet something from yesterday can participate in today's encounter.
+
+They turn the box before reaching the passage.
+
+Perhaps they remember what happened yesterday. Perhaps the possibility of turning the box becomes apparent without yesterday's circumstances entering their attention.
+
+We could ask the person how they knew to turn it.
+
+They might tell us that they had learned something the previous day.
+
+Or they might simply say that it was obvious.
+
+I am interested in the difference between those two answers.
+
+Yesterday something needed to become apparent to them. Today it may belong to the circumstances through which other things become apparent.
+
+The education has not disappeared.
+
+Its formation may have disappeared from their attention.
+
+### The history we need not repeat
+
+Imagine somebody who has recently begun learning another language.
+
+They are in a shop. They would like to ask how much something costs.
+
+They remember a little arrangement of words they have been practising. They say the words.
+
+The person behind the counter understands them.
+
+There is some pleasure in that.
+
+Then the person behind the counter replies.
+
+Our learner may need a little more time. They may recognise a number without being quite certain what else has been said.
+
+There is an encounter to be continued.
+
+Now imagine the same person in a shop ten years later.
+
+They have been living amongst people who speak the language. There has been a considerable education in the intervening years.
+
+They ask how much something costs.
+
+The words may come quite readily.
+
+Their attention can be occupied by the price rather than the means through which the price is to be established.
+
+And perhaps they discover that the person behind the counter has an interesting story to tell.
+
+They can become acquainted with the story without having to leave it repeatedly to consider how the language works.
+
+Something that once occupied much of their attention is now furnishing conditions for the occupation of their attention by something else.
+
+We might ask them to tell us how they acquired this proficiency.
+
+They could tell us some of the story. They could remember particular occasions on which they learned something.
+
+But there will have been a great many occasions that they can no longer recall.
+
+Some of the people who contributed to the education may scarcely be available to them in memory.
+
+They can nevertheless be present in the shop with a proficiency to which those people contributed.
+
+There is a history in their present availability that need not become present as a remembered history.
+
+I would like you to consider how much of your own life is furnished in that manner.
+
+There must have been a time when you learned the meaning of the word *before*.
+
+There must have been occasions on which you became acquainted with the difference between before and after.
+
+I have just made use of that education.
+
+I did not need to find out where it took place.
+
+You did not need to remember it.
+
+The accomplishment of your reading has benefited from something that became available to you at another time.
+
+You have arrived here with much more than you could tell me about the history of your arrival.
+
+### The acquisition and its employment
+
+Somebody has explained to a child how to divide a number by two.
+
+The child has understood the explanation.
+
+They have been able to follow the examples.
+
+The following afternoon the child is in the company of a friend. They have been given twelve strawberries to share.
+
+They could count out six for themselves and six for the friend.
+
+They could distribute the strawberries one at a time until there are none left.
+
+They might recognise that each can have six without doing either of those things first.
+
+The child's earlier education has become available in different circumstances.
+
+There is something in that encounter that deserves our attention.
+
+The child was not taught about those particular strawberries.
+
+There may have been no occasion to mention strawberries during the explanation of division.
+
+Something has been acquired whose availability is not exhausted by the contents of the circumstances in which it was acquired.
+
+We could think of this as one of the ways in which an accomplishment can have a future.
+
+It need not remain attached to its birthplace.
+
+But its future is not necessarily furnished by the fact that the explanation has been understood.
+
+A child may follow the explanation perfectly well while the teacher is in their company. They may find it difficult to recognise where they could make use of what they have understood.
+
+There is a further education available there.
+
+A teacher might accompany the child through some occasions in which the understanding can be exercised.
+
+And then there may come a day when the child discovers an occasion for its exercise that the teacher has never considered.
+
+The education has become more than an acquaintance with what the teacher said.
+
+It has begun to participate in the child's own discovery of the world.
+
+### Learning to do something
+
+Imagine somebody who would like to learn to swim.
+
+They have been given an explanation of a particular movement. They can describe the movement. They understand why the person teaching them would like them to make it.
+
+They enter the water.
+
+There is another accomplishment to be made.
+
+The circumstances in which they now find themselves are furnishing demands that did not have to be resolved in the understanding of the explanation.
+
+They may have difficulty coordinating their movements. They may be concerned about the water getting into their mouth. They may find themselves occupied with matters that an experienced swimmer scarcely has occasion to consider.
+
+The teacher can help them.
+
+And eventually they may become capable of swimming without the teacher's assistance.
+
+There is an interesting change in the availability of the original instruction.
+
+It may remain available as something the person can explain to somebody else.
+
+It may also have contributed to an acquisition through which the person can swim.
+
+These are distinguishable achievements.
+
+We would find it quite natural for somebody to say that they understood the instructions without yet being able to swim.
+
+And we would find it quite natural for an experienced swimmer to be unable to give a particularly adequate account of what they are doing in the water.
+
+An understanding and a proficiency are not necessarily available to us to the same extent.
+
+The instruction has a place in the education of the swimmer. But the swimmer has had to accomplish something in the circumstances of swimming.
+
+Now imagine the person swimming some years later.
+
+They have become interested in the movement of the water around them. They discover that there are things they can do that they had never contemplated while learning to swim.
+
+The acquisition of the proficiency has furnished conditions for an education whose contents were not supplied in the original lessons.
+
+The teacher could have anticipated that possibility.
+
+They need not have anticipated its particular realisation.
+
+There is something very generous about the possibility of teaching somebody something without having to know what they will eventually discover because they have learned it.
+
+### Three accomplishments
+
+I would like to give some attention to this distinction. It will be particularly useful when we come to consider the wealth of guidance that human beings have made available to one another.
+
+Somebody tells you that it can be useful to listen to a person without immediately attempting to correct them.
+
+You understand what they mean.
+
+That is an accomplishment.
+
+You may recognise occasions in your own life when such listening might have been appropriate. You may become quite interested in the instruction.
+
+Now imagine yourself in the company of somebody who is saying something with which you disagree.
+
+You notice that you have begun to prepare a correction.
+
+You decide to give the person a little more opportunity to speak.
+
+Something is being exercised here that was not exercised in the mere understanding of the instruction.
+
+Perhaps on this occasion you find it quite difficult.
+
+There may be another occasion on which you discover what you have done only after you have interrupted the person.
+
+You may find yourself beginning again.
+
+Over the course of a number of encounters, something about your participation in conversations may change.
+
+What you once had to remember to do may become something you can quite readily do.
+
+That is another kind of accomplishment.
+
+It belongs to the lived acquisition of a proficiency.
+
+And then one afternoon somebody tells you something that they have been finding it difficult to say.
+
+You have been listening for a while.
+
+You have made very little contribution to the conversation in the form of words.
+
+The person suddenly discovers something about the circumstances they have been describing.
+
+They had not previously been able to recognise it.
+
+Nor had you known that it was going to become apparent to them.
+
+Something has become intelligible in the company of your acquired proficiency.
+
+There is a third accomplishment.
+
+It has not necessarily occurred in the person who received the original instruction.
+
+It may have occurred in the person who has had the opportunity of being listened to.
+
+We can distinguish the understanding of the instruction, the lived acquisition of what it concerns, and the further intelligibility that becomes possible through its exercise.
+
+The original teacher may never come to know the third accomplishment.
+
+They may have died before it occurs.
+
+Yet there is a history of assistance in the circumstances through which it became available.
+
+I would like us to have that consideration available when we begin to receive some of the guidance offered to humanity by its spiritual teachers.
+
+There are instructions that can become intelligible to us very quickly.
+
+There are proficiencies whose development can occupy a substantial portion of our lives.
+
+And there are discoveries that neither the instructions nor the teachers could have furnished in advance, but whose possibility may be greatly enriched by what we acquire through living them.
+
+It is easy to underestimate the wealth of an instruction if we look only at the understanding of it.
+
+It is also easy to overestimate what we have acquired if we mistake that understanding for the proficiency.
+
+### A new territory
+
+Imagine a person who has learned to play a little piece of music.
+
+The piece is not particularly difficult for an experienced musician.
+
+For the person learning it, there has been a considerable adventure in making its performance available.
+
+They have acquired some coordination. They have become acquainted with a number of relationships between the written music and the instrument. They have learned to recognise when a particular movement has not produced the sound they intended.
+
+Eventually they can play the piece.
+
+Now somebody gives them a different piece of music.
+
+There are things about this second piece that are unfamiliar to them.
+
+But there is an education available to them in its company that they did not possess when they began the first piece.
+
+They can make use of what they have acquired.
+
+They may also begin to notice things about music that were scarcely available to them while they were occupied with acquiring the elementary proficiency.
+
+Perhaps they become interested in why a particular sequence of notes has the effect it has upon them.
+
+Perhaps they begin trying to make a little music of their own.
+
+They may discover a question that they would not have been in a position to ask when they first took up the instrument.
+
+We can appreciate something about the wealth of the first acquisition from here.
+
+It is not exhausted by the first piece of music.
+
+A proficiency has entered the person's life through which a territory of further intelligibility can begin to develop.
+
+The contents of that territory need not have been present to the person who helped them learn the first piece.
+
+Nor need they have been present to the person learning it.
+
+We are in the vicinity of something I have been calling the generative character of intelligibility.
+
+An accomplishment can furnish conditions for further accomplishments.
+
+Those accomplishments can furnish conditions for others.
+
+We do not have to make the first accomplishment infinitely extensive in order to contemplate a continuation whose extent we cannot determine in advance.
+
+Think of a person acquiring the ability to ask a particular kind of question.
+
+That may be quite a modest acquisition.
+
+They have discovered, for instance, that they can ask what would happen if a particular condition were changed.
+
+They may subsequently exercise that possibility throughout an entire career.
+
+The questions they ask need not have been available to the person who taught them that they could ask such questions.
+
+And the questions may furnish an education in what it is worth asking.
+
+There is a domain that develops through participation in it.
+
+We can become increasingly acquainted with its contents without the contents furnishing an exhaustive account of the domain's future.
+
+### What has become important
+
+There is another aspect of acquisition to which I would now like to turn.
+
+A person visits a garden.
+
+Somebody accompanying them is particularly interested in the plants.
+
+They point out a little plant growing near a wall.
+
+The visitor had scarcely noticed it.
+
+They become acquainted with its name. They discover something about the conditions in which it grows.
+
+They may find the information interesting and think very little more about it.
+
+But suppose something else happens.
+
+They begin to take an interest in plants.
+
+There is a difference between the acquisition of some information about a plant and the acquisition of an interest in plants.
+
+The interest can enter into the circumstances of a great many subsequent encounters.
+
+The person is walking along a road they have walked along for years.
+
+They notice something growing at the edge of the road.
+
+The plant may have been there on other occasions. They may have passed it without becoming particularly acquainted with it.
+
+Now they stop.
+
+They want to know what it is.
+
+Their day has acquired an occasion of inquiry.
+
+And the occasion has been furnished partly by something that became important to them in the course of an earlier encounter.
+
+Notice that the information they acquired about the plant near the wall did not necessarily provide the answer to the new question.
+
+It may have contributed to their having the question at all.
+
+We are not merely inheriting the answers we have acquired.
+
+We are inheriting interests through which further questions can become available.
+
+There is a great deal of wealth in that possibility.
+
+A person may become interested in the history of the place where they live. Things they have been passing for twenty years can acquire a new significance.
+
+Somebody may become interested in the experience of people with whom they have been working for a long time. Their acquaintance with the workplace can begin to develop in directions that had previously been of very little concern to them.
+
+A person may become interested in the wellbeing of their intelligibility.
+
+The circumstances of their life need not immediately change.
+
+There may nevertheless be things about those circumstances that begin to acquire a different bearing.
+
+This is why we have spent some time becoming acquainted with intelligibility before going very far into the consideration of its wellbeing.
+
+I would like you to be able to recognise something that could become a matter of concern to you.
+
+Whether it becomes such a matter is not something I can accomplish on your behalf.
+
+And if it does, I need not know the particular questions that will subsequently become available to you through its exercise.
+
+### The inheritance of concern
+
+Imagine a child growing up in the company of somebody who cares a great deal about birds.
+
+The child accompanies the person on walks.
+
+Occasionally the person stops and listens.
+
+They seem to derive considerable pleasure from recognising a particular sound.
+
+The child may not know very much about birds.
+
+But there is already something available to them about the significance of birds in the life of the person with whom they are walking.
+
+Here is something that matters to somebody.
+
+The child may become interested in it too.
+
+Or the child may develop quite different interests.
+
+There is no requirement that the child should reproduce the life of the person whose company they have enjoyed.
+
+Yet the experience of being in the company of somebody to whom something matters can furnish an education of its own.
+
+Consider a household in which people are interested in understanding one another.
+
+A child growing up there may encounter that interest long before they are able to formulate an account of it.
+
+They may discover that adults sometimes take considerable care over finding out what happened before they decide what to do about it.
+
+They may discover that a person can admit to having misunderstood something without losing the affection of the people around them.
+
+They may discover that their own questions are of interest to other people.
+
+Such an inheritance need not arrive in the form of instructions.
+
+It can be available in the conduct of those in whose company the child is living.
+
+And it can have a future of which none of those people has an adequate understanding.
+
+We are continually making things intelligible to one another.
+
+We are also continually making things apparent to one another as worthy of interest.
+
+A person who has acquired a concern can contribute to the conditions in which somebody else develops a concern.
+
+We should distinguish that contribution from the determination of the other person's interests.
+
+The child may take something from the household into circumstances that the household could never have anticipated.
+
+They may become interested in something for reasons that would have been quite unfamiliar to the adults who helped to furnish the conditions of their development.
+
+We can receive an inheritance without having to reproduce the life through which it became available to us.
+
+That applies to concerns as much as it applies to understandings.
+
+### What else can remain available?
+
+I have been considering some of the wealth of our acquisitions.
+
+But there is another side to the matter.
+
+Imagine a person who has been told that they are not very good at learning languages.
+
+Perhaps there were some circumstances in which they found the learning of a language difficult.
+
+Somebody's remark concerning those circumstances acquired a more extensive significance.
+
+It became intelligible to the person as something about themselves.
+
+Now they are offered an opportunity to visit another country.
+
+They may immediately begin to think about the difficulties they would have with the language.
+
+They may decline the opportunity.
+
+An understanding acquired on an earlier occasion has participated in the determination of what is available to them on this one.
+
+And they may never come to discover what their acquaintance with the language could have become.
+
+The original remark may have been made thirty years ago.
+
+The person who made it may have forgotten it before the end of the day.
+
+Its bearing upon another person's life could be considerable.
+
+We have been discovering that acquisitions can make things available.
+
+They can also contribute to things remaining unavailable.
+
+And the fluency of their exercise can make it quite difficult for us to become acquainted with their bearing.
+
+Suppose a person has become convinced that a particular colleague is unreliable.
+
+When the colleague arrives late, the lateness may be immediately intelligible as further evidence of their unreliability.
+
+When the colleague arrives early, the arrival may attract very little attention.
+
+Something already acquired is participating in what becomes apparent about the colleague.
+
+The person need not be consciously attempting to organise the evidence in favour of their conviction.
+
+The conviction may have become extensively available in the course of their ordinary participation.
+
+And it may be acquiring further support through the very circumstances it has helped to make intelligible in a particular way.
+
+We can become increasingly proficient in exercising an inadequate understanding.
+
+We can also become increasingly proficient in pursuing an undertaking that deserves reconsideration.
+
+A person may have become very skilled at defending themselves in an argument.
+
+That proficiency can be of considerable use in appropriate circumstances.
+
+But if they approach every disagreement principally as something in which they must prevail, their proficiency may contribute to the unavailability of something they would otherwise be able to discover.
+
+What they want to accomplish participates in the education they are receiving from their encounters.
+
+There is a future to that education too.
+
+This is one reason why our concern cannot simply be for the expansion of intelligible capacity.
+
+We have to allow ourselves to become acquainted with what our capacities are serving and what their exercise is making available.
+
+A highly effective acquisition can propagate something whose propagation we might not wish to encourage.
+
+And an acquisition whose significance has become apparent to us may furnish an occasion for reconsidering the intention through which it was being exercised.
+
+### Something that need not continue
+
+Imagine a person who has spent a considerable portion of their life attempting to establish something about themselves.
+
+Perhaps they have wanted to demonstrate that they are capable of succeeding in circumstances in which others expected them to fail.
+
+They have acquired a great deal in the course of that undertaking.
+
+They may have developed proficiencies that are of considerable value to them.
+
+And then something about the undertaking begins to become intelligible in a different way.
+
+They may discover that the people whose approval once mattered so much to them are no longer in their lives.
+
+They may become acquainted with something else that matters to them.
+
+They may find that they are capable of employing their acquired proficiencies in the service of an undertaking that has very little to do with the one through which they developed them.
+
+What has happened to the earlier education?
+
+There is no necessity for it to have disappeared.
+
+A person can retain a proficiency without retaining the intention that was extensively involved in its acquisition.
+
+And a person may become interested in a new undertaking without needing to regard their entire earlier life as a mistake.
+
+This gives us a somewhat different way of considering the future of what remains available.
+
+An acquisition can have a future that is not governed by the purpose through which it was acquired.
+
+The person may discover something they would like to accomplish that did not belong to their earlier understanding of what their life was about.
+
+And their earlier education may furnish something for that new undertaking.
+
+There is no need to have anticipated the new interest in order to have acquired capacities that can be of value in its exercise.
+
+That is something worth retaining.
+
+### Our little acquaintance
+
+We can now consider the education we have been undertaking together.
+
+There are a number of expressions in this book that are probably becoming more familiar to you.
+
+Local sufficiency.
+
+An outstanding demand.
+
+What remains available.
+
+You may find them intelligible with less effort than was required when they first entered our conversation.
+
+And you may become capable of making use of them in circumstances to which I have not drawn your attention.
+
+Perhaps you are listening to somebody later today.
+
+Something about their manner of speaking may become apparent to you that you would not ordinarily have noticed.
+
+You need not explain the book to them.
+
+You need not tell them that you have acquired a new understanding.
+
+There may simply be something about your company that is a little different.
+
+Or it may be that nothing of that nature happens for a very long time.
+
+There is no timetable attached to the possibility.
+
+I do not know which of our considerations will remain particularly available to you.
+
+I do not know what significance one of them may acquire in the company of something that becomes intelligible to you five years from now.
+
+I would like our encounter to remain open to that future.
+
+And I would like it to remain open to your discovery that there is something in my understanding that deserves correction.
+
+That too would be a further accomplishment.
+
+There is no requirement that you should retain my understanding in the form in which I have made it available to you.
+
+We have been becoming acquainted with a life of acquisitions whose possibilities of continuation are not exhausted by their formation.
+
+Some of those acquisitions are already furnishing the circumstances through which we receive one another's company.
+
+Some are furnishing the circumstances through which we receive our own lives.
+
+And now a question arises.
+
+If something can remain available to me without my having to recall its formation, and if it can participate in what subsequently becomes intelligible to me, how extensive is the authority it can acquire over my experience?
+
+Can something I have acquired determine what I am capable of recognising about the person in front of me?
+
+Can I discover that it has been doing so?
+
+And can it remain available to me in a different manner?
+
+The person who acquired the understanding and the understanding they acquired have been in our company throughout the book.
+
+I would now like us to become a little better acquainted with the distinction between them.
+
+---
+
 ## The twelve chapters
 
 ### Part I — Becoming acquainted
