@@ -118,9 +118,19 @@ And what an extraordinary thing to be able to ask of yourself.
 
 Your intelligibility has become available to you in the very exercise of your intelligibility. You have introduced the possibility of discovering something about the way you are living a moment while you are living it.
 
+Think of what has just become possible. You can take an interest in the quality of the very activity through which you are taking that interest. There is no need for somebody else to come along and tell you how you are getting on.
+
+This is a new proficiency you can acquire without having to acquire a new endowment. You are learning to exercise what you already possess in the care of its own exercise.
+
 Perhaps you discover that the old conversation deserves a little more attention. Perhaps you have given it quite enough. Perhaps there is no immediate answer. The asking has nevertheless made room for an inquiry that was not there before.
 
 There is a lifetime available for becoming acquainted with what the question concerns. And there is a wealth of guidance in the world that can become newly interesting to somebody who has begun to ask it.
+
+You have begun a conversation with yourself that need not end when you have obtained an answer. What you discover can change the quality of the conversation the next time it arises.
+
+I find this a particularly lovely possibility. There is a way of becoming your own coach in the ordinary course of being alive. Not by assuming that you already know what is best for yourself, but by taking an interest in discovering it.
+
+And you can become better at it.
 
 For the moment, it is enough to appreciate what is already happening.
 
@@ -477,7 +487,15 @@ There is an education in discovering the difference between caring for yourself 
 
 You may find that what is good for you today is different from what was good for you yesterday. There are circumstances in which it is good to persist and circumstances in which it is good to stop. A difficult conversation can be of more value than an agreeable one. And a lovely afternoon can be good for you without having to become an educational undertaking.
 
-You are going to become acquainted with these things through the living of your own life. The question can become more readily available. Your acquaintance with what it concerns can become richer. And the answers can become more discerning.
+You are going to become acquainted with these things through the living of your own life. And something rather wonderful can happen to the inquiry as you do.
+
+Suppose that one evening the question enables you to recognise that you are too tired to continue an argument. You get some rest. The following morning you discover how differently you can receive what somebody is saying to you. That discovery is yours now.
+
+On another evening you may recognise the tiredness before the argument even begins. You have brought something of your earlier education to the occasion on which you are educating yourself again.
+
+The asking of the question can become more discerning because you have been asking it. And the discoveries you make through it can become part of the proficiency with which you ask it next time.
+
+Even the question itself can become the subject of your inquiry. Is the manner in which you are asking it good for you? Perhaps you have been turning a lovely afternoon into an occasion for worrying about yourself. You can discover that there is no need to do that.
 
 There is room for discovery in the care of your intelligibility.
 
@@ -542,6 +560,10 @@ Some guidance can become intelligible in a few moments. Learning to exercise it 
 The person who first offered the guidance need not have anticipated any of that.
 
 A question that takes a few seconds to ask can open an education of extraordinary extent. And it can do so without determining in advance what that education must contain.
+
+The wisdom you receive can enter the conversation you have begun with yourself. You might learn from somebody how to recognise an occasion for forgiveness. Tomorrow you may recognise such an occasion without anybody having to point it out to you. And the experience of forgiving may teach you something that will enrich the next question you ask yourself.
+
+You can inherit an education without having to bring its teacher with you into every circumstance of your life.
 
 There is also a curious aspect of your own experience that you may have had occasion to wonder about. You have been looking for an answer to something. You have thought about it extensively. Eventually you have had to attend to other matters.
 
@@ -670,6 +692,8 @@ You can ask it and discover something quite simple. You can ask it and find that
 And there may come a time when the interest is so much a part of your life that you scarcely have occasion to put it into words. You notice when you have ceased to listen. You recognise when you need rest. You find pleasure in discovering that you were mistaken. The education is there in the living of your day.
 
 Perhaps that would be one of the most beautiful futures for these words. Something of them would remain available to you without your having to remember them.
+
+The conversation would be yours. You could continue it for the rest of your life. And the person asking the question in twenty years' time would have twenty years more of education to bring to the asking of it.
 
 There is a great deal of life ahead of you of which neither of us knows the contents. Even the remainder of this day may furnish you with something that you could not have anticipated when you woke this morning.
 
