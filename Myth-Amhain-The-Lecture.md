@@ -98,7 +98,29 @@ And somewhere in the course of your day a little question may occur to you.
 
 *Is this good for my intelligibility?*
 
-It is a question you can ask yourself. The answer need not be the same tomorrow as it is today. There is time to discover its significance. There is an entire life in which to become acquainted with what it concerns.
+There is something about asking that question which is interesting even before you know what the answer will be.
+
+Imagine you are walking somewhere quite remote. There is a great expanse of country in front of you. Perhaps it is desert. Perhaps it is tundra. You have been walking for some time and have scarcely seen the country at all. You have been occupied by a conversation that took place twenty years ago.
+
+And then the question occurs to you.
+
+Perhaps the very fact that it has occurred to you is already telling you something. There was a time when you could spend an entire afternoon in the company of that conversation without wondering whether its continued occupation of your afternoon was good for you.
+
+Something has changed.
+
+You may still be thinking about the conversation. But the thinking itself has become something you can take an interest in. You may hear the wind. You may notice where you are. There is a little more of the present moment available to you than there was a moment ago.
+
+And you have not yet answered the question.
+
+There is a difference between saying the words and asking the question. You can say the words while scarcely being interested in what they concern. You ask it when you really would like to know.
+
+And what an extraordinary thing to be able to ask of yourself.
+
+Your intelligibility has become available to you in the very exercise of your intelligibility. You have introduced the possibility of discovering something about the way you are living a moment while you are living it.
+
+Perhaps you discover that the old conversation deserves a little more attention. Perhaps you have given it quite enough. Perhaps there is no immediate answer. The asking has nevertheless made room for an inquiry that was not there before.
+
+There is a lifetime available for becoming acquainted with what the question concerns. And there is a wealth of guidance in the world that can become newly interesting to somebody who has begun to ask it.
 
 For the moment, it is enough to appreciate what is already happening.
 
@@ -292,6 +314,14 @@ It took a sustained interest in the phenomenon, through 2025 and 2026, for the p
 
 There are remarkably few letters in the alphabet through which these words have been made available. Yet nobody looking at that alphabet could tell you what your next conversation with a friend will be about.
 
+There is something even more remarkable about the endowment through which the conversation will become intelligible. It need not contain what you are going to discover in the course of it. And the discovery, once made, can itself become material for further discovery.
+
+A child discovers how to count. The numbers become something to investigate. Relationships between numbers become something to investigate. A relationship becomes a theorem. The theorem becomes a little part of something that would have been quite beyond the imagination of the child who began counting.
+
+The extraordinary wealth of the later accomplishment need not have been present in the original endowment as an inventory of answers. What had to be there was the possibility of the next accomplishment. And then the next.
+
+I find that a magnificent provision for the originality of a life.
+
 A form of intelligible accomplishment need not contain the particularity of its exercise in advance. The opening at the gate did not prescribe the afternoon that followed. A form of recognition does not tell you whom you will recognise. A form of settlement does not tell you what will become important enough to require an answer.
 
 And that is where the person exercising the endowment becomes particularly interesting.
@@ -441,7 +471,13 @@ And there are afternoons when the kindest thing you can do for yourself is to ha
 
 None of this requires the continual consideration of your wellbeing. The concern can be quietly present in the way you live. You may find yourself making a little more room for things that have become valuable to you. You may find yourself losing interest in something that once occupied a considerable portion of your attention.
 
-You will have your own education in these matters. What has been good for somebody else may have very little bearing upon the difficulty you are experiencing today. And something you have found valuable for years may cease to be particularly valuable to you.
+There are answers to the question that will scarcely require an inquiry. A whole bottle of vodka is unlikely to be good for the ease and adequacy with which you meet your evening. A cigarette can be quite intelligible as something you want without its being good for you. But what of the continual denial of something you enjoy? What of the insistence that you should always be doing something useful?
+
+There is an education in discovering the difference between caring for yourself and continually withholding something from yourself.
+
+You may find that what is good for you today is different from what was good for you yesterday. There are circumstances in which it is good to persist and circumstances in which it is good to stop. A difficult conversation can be of more value than an agreeable one. And a lovely afternoon can be good for you without having to become an educational undertaking.
+
+You are going to become acquainted with these things through the living of your own life. The question can become more readily available. Your acquaintance with what it concerns can become richer. And the answers can become more discerning.
 
 There is room for discovery in the care of your intelligibility.
 
@@ -465,25 +501,47 @@ The pleasure need not depend upon their becoming more like you.
 
 Humanity has received a remarkable wealth of guidance in the cultivation of such proficiencies. There are people who have devoted much of their lives to becoming acquainted with the nature of love. Others have devoted themselves to the education of attention, the cultivation of peace or the discovery of what it means to forgive.
 
-Their guidance has entered the lives of people in every sort of circumstance. It has been exercised in kitchens, in places of worship, in the company of children and in the difficult business of earning a living.
+And there is a new way of receiving that wealth when the wellbeing of your intelligibility has become a concern of your own.
 
-Some of it can be understood in a few moments.
+Some years ago I began to take an interest in five very different bodies of spiritual teaching. I was interested in The Urantia Book, A Course in Miracles, the teachings of Bashar and Abraham, and the work of Eckhart Tolle.
 
-The education of a life through its exercise may take considerably longer.
+There is an interesting question to ask of such teachings. Suppose you were to spend forty years living what one of them teaches. What would occupy those forty years?
 
-A person can return to a teaching they have known for forty years and discover something in it that they had not previously been in a position to recognise. The words may be exactly as they were on the first occasion. The person has forty years more of living to bring to them.
+You might expect the answer to have a great deal to do with prayer or meditation. And it may. But much of your education would take place while you were getting on with the ordinary business of being alive.
 
-And they may bring a question that could only have arisen through their having lived those years.
+You might be standing in a kitchen, for instance, having a disagreement with somebody you love. You have already decided what they mean. You are scarcely hearing the rest of what they say.
 
-There is a lovely possibility of receiving the wisdom of people whose understanding of the world may differ considerably from your own. You can recognise the value of something they have discovered without acquiring every explanation they have given of it.
+There is an education available to you in that moment.
 
-The great spiritual traditions of humanity contain very different understandings of the nature and purpose of a human life. There is no need to make them agree in order to become interested in the education of the people who receive their guidance.
+In the guidance of The Urantia Book you might discover an interest in the person you have been disagreeing with. There is a life there of which you know considerably less than you may suppose. You might become interested in the purpose your own words are serving. Is it understanding you are seeking, or the pleasure of being right?
 
-What becomes possible in the life of somebody who learns to listen? What becomes possible in the life of somebody who discovers that their happiness need not be entirely dependent upon a particular arrangement of circumstances?
+A Course in Miracles offers a rather different education. It invites a reconsideration of the judgement through which the encounter has become intelligible to you. You may have become very proficient at finding reasons to maintain a grievance. There is a possibility of becoming acquainted with the person without insisting upon the interpretation you have already acquired.
 
-The answers are not all to be found in the teachings. Some will be discovered in the lives of the people who have undertaken the education.
+Bashar's teaching might lead you to become interested in a belief that has been governing your response. Perhaps there is something you believe must happen before you can be happy. It may never have occurred to you to examine that belief. You could discover another possibility of action without requiring the other person to become the person you have been trying to make of them.
 
-And some may be discovered in your life.
+In the teaching of Abraham you might take an interest in the way your thoughts are affecting your emotional experience. Perhaps there is a little relief available to you without pretending that the disagreement has been resolved. You can discover whether another way of regarding something is available from where you presently are.
+
+And in the company of Eckhart Tolle you might become aware of the very experience of being angry. There is no immediate requirement to explain the anger or to turn it into speech. You may discover that you can hear the other person without having to bring the entirety of the argument into the next moment.
+
+These are different undertakings. They arise from different understandings of reality. Yet how readily their practical significance can become apparent when the care of your intelligibility is already something that matters to you.
+
+And perhaps the most appropriate thing to do in that kitchen is to apologise. Perhaps there is a genuine difficulty to be addressed. Perhaps you need to establish what actually happened. An agreeable feeling is not necessarily a sign that you have understood the matter adequately. The education of discernment belongs to the inquiry too.
+
+I commissioned an investigation of those five teachings with an interest in what the application of each might amount to over the course of a lifetime. The resulting study brought together hundreds of practical possibilities. What interested me was how much of the guidance concerned the ordinary activity of a human life. There were things to learn about listening, about desire, about rest, about the use of attention, about the quality of one's work and the way one receives a disappointment.
+
+And here is a lovely thing about the availability of such wisdom. You do not have to take up all these undertakings. You do not have to reconcile the teachings. You can come to them with a question that belongs to you.
+
+A person who has discovered that the continued rehearsal of a grievance is impoverishing their life can find a great inheritance of guidance concerning forgiveness. A person who finds it difficult to be present in the company of somebody they love can become interested in what others have learned about attention. And somebody who has become aware of an interest that could bring a little more delight into their life can discover guidance concerning the exercise of that interest.
+
+You are not beginning your inquiry in an empty world.
+
+There is a wealth of education available to you that you have not had to originate. Some of it has taken centuries to develop. Some of it has been discovered by people living quite recently. And you can receive what is useful without giving away the responsibility for discovering what is useful.
+
+Some guidance can become intelligible in a few moments. Learning to exercise it may take a considerable portion of your life. And then there is the wealth of what may become intelligible to you because you have learned to live it.
+
+The person who first offered the guidance need not have anticipated any of that.
+
+A question that takes a few seconds to ask can open an education of extraordinary extent. And it can do so without determining in advance what that education must contain.
 
 There is also a curious aspect of your own experience that you may have had occasion to wonder about. You have been looking for an answer to something. You have thought about it extensively. Eventually you have had to attend to other matters.
 
@@ -601,15 +659,15 @@ The question with which I would like to leave you is the one you encountered ear
 
 *Is this good for my intelligibility?*
 
-There is something about the simplicity of the question that appeals to me. You need not carry the contents of an hour's reading with you in order to ask it. You need not remember the names of the forms of intelligible accomplishment. You need not be acquainted with a particular spiritual teaching.
+You need not carry the contents of this lecture with you in order to ask it. You need not remember the Fifty-Four. You need not have read a particular spiritual teaching. You can be a thousand miles from the nearest library and still have the subject of the inquiry in your care.
 
-You can ask it in the middle of an ordinary afternoon.
+And perhaps tomorrow the question will come to you at a moment when you have been quite absorbed in something. There may be a little surprise in finding that it has occurred to you at all. Something that became important this afternoon has found its way into tomorrow.
 
-Something may become apparent to you about the manner in which you are spending the afternoon. You may recognise that you are enjoying it immensely. You may discover that a matter you have been putting off deserves a little of your time. You may find that the question brings you no immediate answer.
+The question has a life beyond these words.
 
-You are free to continue with the afternoon.
+You can ask it and discover something quite simple. You can ask it and find that you have a great deal still to learn. You can return to a teaching you have known for years or discover one you have never heard of. You can learn something from a child. There is a whole world of assistance available to the interest you have begun to take.
 
-The concern can find its own place in your life. It can develop in the company of other things that matter to you. And there may come a time when you scarcely have occasion to put it into words. It may be there in the way you receive something you had not expected to hear.
+And there may come a time when the interest is so much a part of your life that you scarcely have occasion to put it into words. You notice when you have ceased to listen. You recognise when you need rest. You find pleasure in discovering that you were mistaken. The education is there in the living of your day.
 
 Perhaps that would be one of the most beautiful futures for these words. Something of them would remain available to you without your having to remember them.
 
