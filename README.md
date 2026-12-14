@@ -14,7 +14,7 @@ Its one recommendation is a question addressed by each person to themselves:
 
 - [Myth Amháin.md](Myth%20Amh%C3%A1in.md) — canonical manuscript, preface and twelve-chapter architecture.
 - [index.html](index.html) — public reading edition.
-- [Myth-Amhain-The-Lecture.md](Myth-Amhain-The-Lecture.md) — complete revised lecture (11,622 words).
+- [Myth-Amhain-The-Lecture.md](Myth-Amhain-The-Lecture.md) — complete revised lecture (12,044 words).
 - [lecture.html](lecture.html) — public lecture reading edition.
 - [AGENTS.md](AGENTS.md) — instructions for future writing collaborators.
 - [CONTINUATION.md](CONTINUATION.md) — editorial charter, conceptual inheritance and live checkpoint.
