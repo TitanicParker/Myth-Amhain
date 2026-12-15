@@ -12,6 +12,8 @@ Its one recommendation is a question addressed by each person to themselves:
 
 ## Repository map
 
+- [The Fifty-Four — An Education in the Richness of Existence](The_Fifty_Four_An_Education_in_the_Richness_of_Existence.md) — philosophical companion exploring all 54 structural identities as beginnings for inquiry into experiential richness, freedom, appreciation and flourishing.
+
 - [Myth Amháin.md](Myth%20Amh%C3%A1in.md) — canonical manuscript, preface and twelve-chapter architecture.
 - [index.html](index.html) — public reading edition.
 - [Myth-Amhain-The-Lecture.md](Myth-Amhain-The-Lecture.md) — complete revised lecture (12,044 words).
