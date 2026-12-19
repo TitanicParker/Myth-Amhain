@@ -12,6 +12,7 @@ Its one recommendation is a question addressed by each person to themselves:
 
 ## Repository map
 
+- [Conceptual Alchemy — The Fifty-Four Cards](https://titanicparker.github.io/Myth-Amhain/Conceptual%20Alchemy%20-%20The%20Fifty-Four%20Cards.html) — interactive card exposition of the 54 conceptual forms.
 - [The Hundred Inheritances](THE-HUNDRED-INHERITANCES.md) — proposed investigation of one hundred ordinary inheritances, their antecedent accomplishments and what they make possible; research companion, not part of the canonical manuscript.
 - [The Four Constitutional Vantage Points](FOUR-CONSTITUTIONAL-VANTAGE-POINTS.md) — research memorandum on reality, recognition, communication and reception.
 
