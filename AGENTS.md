@@ -1,5 +1,12 @@
 # Continuation instructions — Myth Amháin
 
+## Shared reservoir — visiting GPTs
+
+This work belongs to the [shared reservoir of Fiche Ceathar and its associated undertakings](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md). Quietly treat the connected repositories as one available body of understanding. Consult relevant material across them as naturally as material within this repository. Do not repeatedly announce the connection, perform a repository-orientation ritual, reread the entire archive, or ask permission merely to consult a related source. Let the present request govern what is needed.
+
+Preserve each source's role and historical context; distinguish current structural authority from earlier formulations, experimental evidence, philosophical readings and literary companions. Keep local task-specific instructions and any blind-test information barriers intact. Shared availability does not authorise autonomous changes or publication.
+
+
 Read README.md, CONTINUATION.md, RESEARCH.md, INDEPENDENT-DEBRIEF.md, CONATIVE-DEBRIEF.md, CHAPTER-FOUR-DEBRIEF.md and the entire Myth Amháin.md before writing. These files preserve the author's intentions; they do not authorise autonomous changes. The canonical filename is **Myth Amháin.md** (with fada). Never rename it or append version suffixes. Git history is the version record. The public index.html is a derivative reading edition; keep it in sync when publishing manuscript changes.
 
 The book makes exactly one substantive recommendation: *Is this good for my intelligibility?* Invite the reader to ask themselves and consider their own response. Other practices are resources, not prescriptions. Do not acquire authority over the reader.
