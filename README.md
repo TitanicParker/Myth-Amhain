@@ -1,5 +1,7 @@
 # Myth Amháin
 
+Part of the [shared reservoir of Fiche Ceathar and its associated works](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md).
+
 *The intelligible life — the cultivation of our common human endowment.*
 
 [Read the book](https://titanicparker.github.io/Myth-Amhain/) · [Read the lecture](https://titanicparker.github.io/Myth-Amhain/lecture.html) · [Fiche Ceathar](https://titanicparker.github.io/fiche-ceathar/)
